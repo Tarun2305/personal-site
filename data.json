@@ -387,16 +387,28 @@
     "reuters": [],
     "bbc": [
       {
-        "title": "Pensions and benefits services still down after 'cyber incident'",
-        "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-28T09:10:32Z",
-        "description": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that."
+        "title": "Argentina's bid to stop Falklands oil drilling rejected",
+        "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T18:01:05Z",
+        "description": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
       },
       {
-        "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-27T22:03:22Z",
-        "description": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words."
+        "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+        "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T16:18:15Z",
+        "description": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?"
+      },
+      {
+        "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+        "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T16:53:20Z",
+        "description": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+      },
+      {
+        "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+        "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T18:02:35Z",
+        "description": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian."
       },
       {
         "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -405,104 +417,80 @@
         "description": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
       },
       {
-        "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-        "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-28T10:14:37Z",
-        "description": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
-      },
-      {
-        "title": "Pharmacies get new powers to swap prescriptions during shortages",
-        "link": "https://www.bbc.co.uk/news/articles/cw5y1pelzm8ro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-28T06:00:11Z",
-        "description": "If a medicine is out of stock, staff can offer the same drug in a different strength or form, like a capsule instead of a pill."
-      },
-      {
-        "title": "Set time aside for children to read for pleasure, schools to be told",
-        "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-28T08:27:17Z",
-        "description": "The government says its new cirriculum hopes to reverse declining literacy rates and combat \"mindless scrolling\"."
-      },
-      {
-        "title": "How a football team rebuilt after 19 players died in plane crash",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-28T06:30:34Z",
-        "description": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
-      },
-      {
-        "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+        "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
         "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
         "published": "2026-11-28T01:12:28Z",
         "description": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops."
+      },
+      {
+        "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+        "link": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T16:18:58Z",
+        "description": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+      },
+      {
+        "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
+        "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T03:03:36Z",
+        "description": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost."
       }
     ],
     "aljazeera": [
       {
-        "title": "Two visions of Spain collide as voters weigh PM Sanchez’s record",
-        "link": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-        "published": "2026-11-28T10:36:41Z",
-        "description": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority."
+        "title": "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
+        "link": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+        "published": "2026-11-28T18:48:52Z",
+        "description": "Saturday night's offer comes after Netanyahu proposed rotating rotating the prime minister's office with Eisenkot."
       },
       {
-        "title": "Why is Trump backing Iraq’s anti-smuggling campaign?",
-        "link": "https://www.aljazeera.com/news/2026/11/28/why-is-trump-backing-iraqs-anti-smuggling-campaign?traffic_source=rss",
-        "published": "2026-11-28T10:32:42Z",
-        "description": "Baghdad's push to seize control of smuggling routes, border crossings and oilfields has Washington's support."
+        "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+        "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+        "published": "2026-11-28T18:27:22Z",
+        "description": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies."
       },
       {
-        "title": "Several students killed in blast beside Afghan school",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-        "published": "2026-11-28T10:05:26Z",
-        "description": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan."
+        "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+        "published": "2026-11-28T18:06:10Z",
+        "description": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches."
       },
       {
-        "title": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
-        "published": "2026-11-28T09:59:11Z",
-        "description": "Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers."
+        "title": "Dozens reported killed in series of Myanmar air attacks",
+        "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+        "published": "2026-11-28T17:29:28Z",
+        "description": "A wedding party, school, monastery, market and camp for displaced people were bombed."
       },
       {
-        "title": "Gaza’s chess players survive a genocide and rebuild a community",
-        "link": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-        "published": "2026-11-28T09:41:45Z",
-        "description": "Gaza's chess players are returning to the sport after three years of genocide."
+        "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+        "published": "2026-11-28T17:07:44Z",
+        "description": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final."
       },
       {
-        "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-        "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-        "published": "2026-11-28T09:35:15Z",
-        "description": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN."
+        "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+        "published": "2026-11-28T17:05:47Z",
+        "description": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers."
       },
       {
-        "title": "Spain faces political shift as far right gains ground",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-        "published": "2026-11-28T08:54:02Z",
-        "description": "Spain faces political shift as far right gains ground"
+        "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+        "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+        "published": "2026-11-28T17:00:58Z",
+        "description": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone."
       },
       {
-        "title": "What can we learn from successful peace deals? | Episode 2",
-        "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-        "published": "2026-11-28T08:30:00Z",
-        "description": "Top conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars."
+        "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+        "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+        "published": "2026-11-28T16:43:01Z",
+        "description": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again."
       }
     ],
     "ft": [
       {
-        "title": "Wave of cyber incidents rattles western economies",
-        "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-        "published": "2026-11-27T16:19:21Z",
-        "description": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI"
-      },
-      {
-        "title": "Can AI crack encryption?",
-        "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-        "published": "2026-11-27T18:16:51Z",
-        "description": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce"
-      },
-      {
-        "title": "The mathematicians living through an AI revolution",
-        "link": "https://www.ft.com/content/f27646d1-d8f2-4592-8d0e-bcce6c6da061?syn-25a6b1a6=1",
-        "published": "2026-11-28T05:00:32Z",
-        "description": "Startling digitally assisted discoveries have raised questions about the future of human experts in the field"
+        "title": "The Russian billionaire with a secret stake in Tether",
+        "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+        "published": "2026-11-28T17:00:05Z",
+        "description": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant"
       },
       {
         "title": "AI agents are coming for big business",
@@ -511,10 +499,10 @@
         "description": "The technology could unleash much greater competition. But users are wary of giving away too much"
       },
       {
-        "title": "Pedro Sánchez: the partisan warrior fighting to the last",
-        "link": "https://www.ft.com/content/ad9ff980-d165-42ef-8c74-4ff5acabe09a?syn-25a6b1a6=1",
-        "published": "2026-11-28T05:00:32Z",
-        "description": "Spain’s socialist prime minister is a political survivor — but anger over migration and housing could mark the end of his tenure"
+        "title": "The little court that’s never been busier. Or under more pressure",
+        "link": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
+        "published": "2026-11-28T05:00:25Z",
+        "description": "Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history"
       },
       {
         "title": "‘Only in America’ and other good lies",
@@ -533,6 +521,18 @@
         "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
         "published": "2026-11-28T05:00:41Z",
         "description": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month"
+      },
+      {
+        "title": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
+        "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
+        "published": "2026-11-28T18:05:51Z",
+        "description": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results"
+      },
+      {
+        "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
+        "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+        "published": "2026-11-28T10:14:12Z",
+        "description": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas"
       }
     ],
     "restofworld": [
@@ -641,10 +641,16 @@
     "chelsea": [],
     "chelsea_bbc": [
       {
+        "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-11-28T11:53:00Z",
+        "description": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?"
+      },
+      {
         "title": "Have Chelsea hit rock bottom after Nottingham Forest defeat?",
         "link": "https://www.bbc.co.uk/sport/football/videos/cqg7ld0x729xo?at_medium=RSS&at_campaign=rss",
         "published": "2026-11-28T10:35:46Z",
-        "description": "Chelsea fan Savage Dan reckons Xabi Alonso's side have hit \"rock bottom\" after their 3-2 defeat against Nottingham Forest."
+        "description": "Chelsea fan Savage Dan reckons Xabi Alonso's side needs major surgery after losing three Premier League games on the bounce."
       },
       {
         "title": "Gibbs-White stars, Fofana struggles - player ratings for Forest v Chelsea",
@@ -681,21 +687,39 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cr3wgd5exl0do?at_medium=RSS&at_campaign=rss",
         "published": "2026-11-26T13:23:05Z",
         "description": "Alejandro Garnacho's brief Aston Villa career already looks over, so what next for the 22-year-old?"
-      },
-      {
-        "title": "Raheem Sterling - from national icon to suspended jail sentence",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cxzd9ydqzylno?at_medium=RSS&at_campaign=rss",
-        "published": "2026-11-25T12:42:57Z",
-        "description": "Fourteen years after making his Premier League debut at 17, Raheem Sterling has been given a suspended prison sentence."
       }
     ],
     "chelsea_sky": [],
     "guardianfootball": [
       {
-        "title": "Manchester United v Brentford buildup, Premier League news and more – matchday live",
-        "link": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-buildup-premier-league-news-and-more-matchday-live",
-        "published": "2026-11-28T10:38:47Z",
-        "description": "Latest team news, Premier League buildup and more Get in touch: email the matchday live team Crack open the Vitamin D supplements, there doesn’t seem to be much sign of sunshine anywhere across the UK today. Certainly the sky in Lincoln looks very similar to the one outside my window in London. Wesley Fofana was booed by Chelsea’s fans yesterday, and substituted early in the second half, after his decision to give an unauthorised interview to a French YouTuber, in which he joked about the club’s Carabao Cup defeat to Liverpool, and for which he has apologised and which he has promised not to repeat. Among other things, supporters sang “You’re not welcome here” when he was on the ball. This…"
+        "title": "Ipswich Town v Aston Villa: Premier League – live",
+        "link": "https://www.theguardian.com/football/live/2026/nov/28/ipswich-town-v-aston-villa-premier-league-live",
+        "published": "2026-11-28T19:22:27Z",
+        "description": "️⚽️ U️pdates from 5.30pm (GMT) kick-off at Portman Road ⚽️ Get in touch: mail Scott about the game Ipswich kick off and immediately give the ball away. Jackson runs at their defence but is dispossessed. Lukic counters … then on 18 seconds, Kamara is booked for tugging him back! Some start. The teams are out. It’s a cold evening in Suffolk. Ipswich are in blue, Villa all claret. We’ll be off in two shakes of Aston the Bear’s tail. Continue reading..."
+      },
+      {
+        "title": "Manchester United mauled by Brentford in Pochettino’s ugly Old Trafford debut",
+        "link": "https://www.theguardian.com/football/2026/nov/28/manchester-united-brentford-premier-league-match-report",
+        "published": "2026-11-28T17:03:40Z",
+        "description": "Utter despair for Mauricio Pochettino’s new Manchester United project; sheer deserving delight for Brentford who ended an 89-year wait to win here. They made this fine history because they were ruthless – Callum Wilson’s double preying on the latest Senne Lammens, Lisandro Martínez and Harry Maguire errors and sending them on their way to a memorable triumph. For United, it was the latest in a sorry catalogue of horror shows, from front to back. To paraphrase the famous cricket aphorism: they can’t attack, can’t defend and the midfield is a liability too. Continue reading..."
+      },
+      {
+        "title": "Sean Longstaff double fires Leeds past overwhelmed Coventry",
+        "link": "https://www.theguardian.com/football/2026/nov/28/leeds-coventry-premier-league-match-report",
+        "published": "2026-11-28T16:54:51Z",
+        "description": "Leeds are becoming the poster boys of evolutionary progress in the Premier League. In their second season back in the top flight, they sit sixth after almost a third of the season, having made light work of a meek Coventry. Sean Longstaff’s double after Dominic Calvert-Lewin’s opener were more than enough, although Leeds should have had plenty more. Guided by Daniel Farke’s efficient and effective tactics and careful recruitment, without breaking the bank, they are rapidly becoming one of the league’s least favoured opponents thanks to their physicality and technical ability. They are yet to lose here this season and never looked like relinquishing that statistic on Saturday, as fans start…"
+      },
+      {
+        "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+        "link": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "published": "2026-11-28T17:32:46Z",
+        "description": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under their new manager Scott Parker. A powerful Konstantinos Mavropanos header after 71 minutes denied Stoke the point Mark Robins’ side needed to take over as Championship leaders. But, as welcome as a first victory in seven matches was for West Ham, they must wait anxiously to hear the extent of what appeared to be a right ankle injury to Bowen, which forced the England international to leave the field in discomfort after only 10 minutes. Continue reading..."
+      },
+      {
+        "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+        "link": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg",
+        "published": "2026-11-28T17:12:21Z",
+        "description": "Munich captain sent off in 0-0 at Hamburg Schalke shattered in record 8-1 defeat by Paderborn Bayern Munich were held to a scoreless draw away at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday. This story will be updated Continue reading..."
       },
       {
         "title": "Basque to the future: Andoni Iraola fired up for first Merseyside derby",
@@ -704,40 +728,16 @@
         "description": "Liverpool head coach sees parallels with Athletic v Sociedad derby as he comes up against his old foe David Moyes “I haven’t lived this derby,” Andoni Iraola acknowledged, and yet he already feels it. A former Athletic Bilbao captain coming up against an ex-Real Sociedad head coach needs no instruction on the importance of winning a derby, whether in the Basque country or on Merseyside. But this week, as the Liverpool head coach approaches his first experience of the latter, there has been no escape. “It has been very easy for me here,” says Iraola of his five months on Merseyside. “Family-wise we have settled in really well. People here are very friendly, they love to talk to you but in a…"
       },
       {
+        "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+        "link": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two",
+        "published": "2026-11-28T15:29:35Z",
+        "description": "Steve Evans on the brink after 3-1 home defeat Former England full-back last coached Serie B’s Cesena Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans if the League Two club decide to act. Continue reading..."
+      },
+      {
         "title": "Gibbs-White and Igor Jesus fire Nottingham Forest past shaky Chelsea",
         "link": "https://www.theguardian.com/football/2026/nov/27/nottingham-forest-chelsea-premier-league-match-report",
         "published": "2026-11-27T22:10:35Z",
         "description": "Wesley Fofana, as a former Leicester player, might have expected the celebrating Nottingham Forest fans to give him a hard time. But, at the end of a week in which he invited opprobrium by making light of missing a penalty at Liverpool in an unsanctioned French interview, he endured the ultimate ignominy when Chelsea supporters followed a four-letter suggestion to tell the defender: “You’re not welcome here.” Fofana was humiliated by Liam Delap before fouling the former Chelsea striker for a penalty that Morgan Gibbs-White converted for the first of his two goals. The result, coming after Forest’s win against Manchester City in their last match at the City Ground, means they climb three…"
-      },
-      {
-        "title": "Spygate tensions erupt at Southampton after Finn Azaz’s cry-baby celebration riles Boro",
-        "link": "https://www.theguardian.com/football/2026/nov/27/southampton-middlesbrough-championship-match-report-spygate-finn-azaz",
-        "published": "2026-11-27T22:11:28Z",
-        "description": "When asked whether he had any regrets about running the length of the pitch to goad the Middlesbrough supporters he used to call his own with a mock crying celebration, Finn Azaz was unequivocal. “None whatsoever,” said the Southampton playmaker. And you get the sense that very few associated with his club disagreed. Southampton, and their manager Tonda Eckert, long ago admitted their Spygate crime. Based on the behaviour of many connected to the south-coast club – their manager a notable exception – they have embraced it. The sense of aggrievement that it cost them the chance of promotion last season remains. Continue reading..."
-      },
-      {
-        "title": "The Renéessance is over but Arsenal’s chaotic cycle will go on without further change | Suzanne Wrack",
-        "link": "https://www.theguardian.com/football/2026/nov/28/renee-slegers-arsenal-womens-super-league",
-        "published": "2026-11-28T08:00:33Z",
-        "description": "Renée Slegers’ exit, 18 months on from European glory, was inevitable but much of the blame lies with those higher up The Renéessance is over. Three down, how many more to go? The exit of Arsenal manager, Renée Slegers, 18 months after delivering European glory was somewhat inevitable, her position made untenable after six home draws in six games and just 15 points from 11 games, but will it solve the Gunners’ problems? There were high expectations in north London prior to the season, after difficult starts in back-to-back WSL campaigns put them outside a real title challenge within the opening few games. Continue reading..."
-      },
-      {
-        "title": "Arteta sets Arsenal 100-point Premier League target to emulate Manchester City",
-        "link": "https://www.theguardian.com/football/2026/nov/27/arteta-sets-arsenal-100-point-premier-league-target-to-emulate-manchester-city",
-        "published": "2026-11-27T22:30:22Z",
-        "description": "‘It’s only been done once and that’s what we want’ Arteta not being drawn on City’s financial charges Mikel Arteta has set Arsenal the ­target of emulating Manchester City by becoming only the second team in Premier League history to record 100 points in a season. Arteta was an assistant for Pep Guardiola’s side when they achieved the landmark in the 2017-18 campaign, beating second-placed Manchester United by 19 points. City head to the Emirates Stadium on Sunday already trailing Arsenal by six points after just 11 games, with Enzo Maresca’s side having failed to win any of their four previous league matches. Continue reading..."
-      },
-      {
-        "title": "‘My Tottenham was born’: De Zerbi harks back to opening defeat for Sunderland return",
-        "link": "https://www.theguardian.com/football/2026/nov/27/roberto-de-zerbi-tottenham-sunderland",
-        "published": "2026-11-27T22:30:22Z",
-        "description": "Spurs head coach intends to draw on last season’s trauma Italian praises club after Williams-Barnett signs contract Tottenham’s trip to Sunderland takes Roberto De Zerbi back to the start. The Italian’s first game as the club’s manager came at the Stadium of Light in April and relegation was on the cards when his new side slipped to a 1-0 defeat . The result left Spurs in the bottom three, two points below West Ham, and De Zerbi has not forgotten the reaction in the dressing room after the final whistle. Survival was secured on the final day of last season but he is taking nothing for granted after a promising run of form. Continue reading..."
-      },
-      {
-        "title": "Columbus Crew eliminate Messi and Inter Miami from MLS playoffs with stoppage-time strike",
-        "link": "https://www.theguardian.com/football/2026/nov/27/inter-miami-columbus-crew-mls-playoffs-lionel-messi",
-        "published": "2026-11-28T03:53:14Z",
-        "description": "Santiago Rodríguez strikes in stoppage time to seal win Inter Miami fail to defend 2025 MLS Cup title. Messi retired internationally earlier this year Inter Miami’s quest to defend their MLS Cup title is over. The South Florida side had two gilt-edged chances to take the lead in Game 2 of their best-of-three first-round series against Columbus in the MLS Playoffs on Friday, but missed both of them along with several others, later succumbing to a terrific stoppage-time winner from Santi Rodríguez in a 1-0 win for the Crew. Continue reading..."
       }
     ],
     "spielverlagerung": [
@@ -1349,6 +1349,12 @@
     ],
     "filmstage": [
       {
+        "title": "Adam Driver Joins Jenna Ortega In Leos Carax’s Post-Apocalyptic Drama Lily May B",
+        "link": "https://thefilmstage.com/adam-driver-joins-jenna-ortega-in-leos-caraxs-lily-may-b/",
+        "published": "2026-11-28T18:13:03Z",
+        "description": "After news broke earlier this year that Jenna Ortega’s career was getting a much-needed artistic resuscitation, set to lead Leos Carax’s next project Lily May B, the director has now revealed his Annette star Adam Driver will join the project, which is set to shoot this spring. “I thought it would be a small production, […]"
+      },
+      {
         "title": "Cahiers du cinéma’s Top 15 Films of 2026 Includes All of a Sudden, Ella McCay, La Gradiva, and The Unknown",
         "link": "https://thefilmstage.com/cahiers-du-cinemas-top-15-films-of-2026-includes-all-of-a-sudden-ella-mccay-la-gradiva-and-the-unknown/",
         "published": "2026-11-27T14:52:18Z",
@@ -1389,12 +1395,6 @@
         "link": "https://thefilmstage.com/ryusuke-hamaguchi-on-all-of-a-sudden-his-american-debut-and-embracing-the-impossible/",
         "published": "2026-11-24T17:05:01Z",
         "description": "There was a very possible path for Ryusuke Hamaguchi that would’ve gone poorly. The small class of international auteurs who achieve such a level of success as Drive My Car swiftly find themselves courted by entities who will bring them into the whirlpool of international co-productions or, God help them, American studio films that stifle […]"
-      },
-      {
-        "title": "Colin Meloy on the Magic of Wildwood and 25 Years of The Decemberists",
-        "link": "https://thefilmstage.com/colin-meloy-on-the-magic-of-wildwood-and-25-years-of-the-decemberists/",
-        "published": "2026-11-24T14:58:57Z",
-        "description": "Even before The Decemberists were formed in 2000, Colin Meloy and Carson Ellis were working on ideas for their epic, Portland-set fantasy novel Wildwood, which was finally completed and released in 2011, spanning more than 500 pages. Before the book hit shelves, LAIKA optioned the rights to adapt the tale into a stop-motion feature. But […]"
       }
     ],
     "cinephilia": [
@@ -1545,16 +1545,16 @@
         "description": "Back home in Palestine, my grandparents’ music drove me mad. Now I’m in the US, I’m the one singing along - by Elissa Odeh Read on Psyche"
       },
       {
-        "title": "There and back",
-        "link": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
-        "published": "2026-11-26T11:00:00Z",
-        "description": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
-      },
-      {
         "title": "What exile was like for the first people called ‘refugees’",
         "link": "https://psyche.co/ideas/what-exile-was-like-for-the-first-people-called-refugees",
         "published": "2026-11-26T11:00:00Z",
         "description": "Persecuted in 17th-century France, the Huguenots fled their homeland. Their memoirs reveal how they suffered and survived - by Nora Baker Read on Psyche"
+      },
+      {
+        "title": "There and back",
+        "link": "https://psyche.co/notes-to-self/im-moving-back-where-i-grew-up-i-know-it-wont-be-the-same",
+        "published": "2026-11-26T11:00:00Z",
+        "description": "A lost home lives on in spikes of joy and longing; it shifts in memory as life changes. But it’s never the same - by Pam Weintraub Read on Psyche"
       },
       {
         "title": "Alone-together in Karachi",
@@ -1667,6 +1667,18 @@
     ],
     "nautilus": [
       {
+        "title": "Heat Can Kill. It Can Also Heal",
+        "link": "https://nautil.us/heat-can-kill-it-can-also-heal-1287047/",
+        "published": "2026-11-28T15:00:00Z",
+        "description": "From sauna sessions to hospital hyperthermia, it is emerging as a promising healing tool"
+      },
+      {
+        "title": "Astronomers Have Found a Star System That “Should Not Exist”",
+        "link": "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107/",
+        "published": "2026-11-28T13:00:00Z",
+        "description": "A most unusual triple-star setup"
+      },
+      {
         "title": "The Next Frontier for Cancer Research? Space",
         "link": "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099/",
         "published": "2026-11-27T21:00:00Z",
@@ -1701,18 +1713,6 @@
         "link": "https://nautil.us/how-nuclear-bomb-testing-led-to-the-discovery-of-a-100-year-old-fish-1287009/",
         "published": "2026-11-27T13:00:00Z",
         "description": "These fish had long, eventful lives"
-      },
-      {
-        "title": "The Enormous Rodents of Prehistoric Thailand",
-        "link": "https://nautil.us/the-enormous-rodents-of-prehistoric-thailand-1287085/",
-        "published": "2026-11-26T17:00:00Z",
-        "description": "They were roughly the size of a dog"
-      },
-      {
-        "title": "The Rise of the Fire Creatures",
-        "link": "https://nautil.us/the-rise-of-the-fire-creatures-1287034/",
-        "published": "2026-11-26T15:00:00Z",
-        "description": "When human beings learned to tame heat and light we became a different species altogether"
       }
     ],
     "worksinprogress": [],
