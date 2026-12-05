@@ -387,28 +387,22 @@
     "reuters": [],
     "bbc": [
       {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T21:48:29Z",
+        "description": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
+      },
+      {
         "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
         "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-05T12:57:42Z",
         "description": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\"."
       },
       {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05T10:59:40Z",
-        "description": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
-      },
-      {
-        "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-        "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05T08:53:14Z",
-        "description": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found."
-      },
-      {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05T14:54:37Z",
-        "description": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+        "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+        "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T20:56:26Z",
+        "description": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency."
       },
       {
         "title": "After the Burnham bounce, is this week the government's first wobble?",
@@ -417,10 +411,16 @@
         "description": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg"
       },
       {
-        "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-        "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05T08:54:40Z",
-        "description": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945."
+        "title": "Two men die in Channel crossing after girl's death",
+        "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T18:59:11Z",
+        "description": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday."
+      },
+      {
+        "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+        "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T20:46:13Z",
+        "description": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson."
       },
       {
         "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
@@ -429,92 +429,80 @@
         "description": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months."
       },
       {
-        "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-        "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-04T19:02:19Z",
-        "description": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong."
+        "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+        "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T06:02:51Z",
+        "description": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance."
       }
     ],
     "aljazeera": [
       {
-        "title": "How are ships getting through Bab al-Mandeb despite Houthi threat?",
-        "link": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-        "published": "2026-12-05T14:15:48Z",
-        "description": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen"
+        "title": "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
+        "link": "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
+        "published": "2026-12-05T21:46:35Z",
+        "description": "The US ambassador to the UN takes on a new role as the public face of the Trump administration."
       },
       {
-        "title": "Jerusalem Daily: 22,000 tents flooded in Gaza",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/jerusalem-daily-22000-tents-flooded-in-gaza?traffic_source=rss",
-        "published": "2026-12-05T14:15:20Z",
-        "description": "Winter storms have left thousands of tents uninhabitable in Gaza, with nearly a million Palestinians at risk of flooding"
+        "title": "Pro-Palestine marchers rally in Rome amid worries over anti-Semitism law",
+        "link": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+        "published": "2026-12-05T21:44:31Z",
+        "description": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy's new anti-Semitism law."
       },
       {
-        "title": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
-        "link": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss",
-        "published": "2026-12-05T14:00:29Z",
-        "description": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action."
+        "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+        "published": "2026-12-05T21:37:14Z",
+        "description": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests"
       },
       {
-        "title": "Why has Trump granted a posthumous pardon to Billie Holiday?",
-        "link": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday?traffic_source=rss",
-        "published": "2026-12-05T13:24:16Z",
-        "description": "Trump has issued a batch of more than 60 pardons, including posthumous ones for Billie Holiday and boxer Joe Louis."
+        "title": "Iran’s national identity in the face of the US-Israeli War",
+        "link": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+        "published": "2026-12-05T21:11:39Z",
+        "description": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war."
       },
       {
-        "title": "Tottenham vs Arsenal: Premier League – teams, prediction, lineups, start",
-        "link": "https://www.aljazeera.com/sports/2026/12/5/tottenham-vs-arsenal-premier-league-teams-prediction-lineups-start?traffic_source=rss",
-        "published": "2026-12-05T12:57:04Z",
-        "description": "Tottenham entertain Arsenal in the famed North London derby with both needing to prove points."
+        "title": "Man United fans block team bus, delaying Coventry match",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+        "published": "2026-12-05T20:52:02Z",
+        "description": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City."
       },
       {
-        "title": "Iran’s influenza outbreak could be deadlier this winter as US siege bites",
-        "link": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss",
-        "published": "2026-12-05T12:50:14Z",
-        "description": "Shortage of vaccines and medication worsens Influenza outbreak."
+        "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
+        "published": "2026-12-05T20:34:40Z",
+        "description": "US Army executes Nidal Hasan by firing squad at Fort Hood"
       },
       {
-        "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-        "published": "2026-12-05T12:44:30Z",
-        "description": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts."
+        "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
+        "published": "2026-12-05T20:34:22Z",
+        "description": "Protesters marched in London against UK immigration reforms due to take effect in January."
       },
       {
-        "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
-        "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-        "published": "2026-12-05T12:31:31Z",
-        "description": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom."
+        "title": "Hezbollah supporters block roads in protest over disarmament",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
+        "published": "2026-12-05T20:31:14Z",
+        "description": "Hezbollah supporters block roads in protest over disarmament"
       }
     ],
     "ft": [
       {
-        "title": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-        "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-        "published": "2026-12-04T23:08:10Z",
-        "description": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens"
-      },
-      {
-        "title": "Jensen Huang’s closed-door House testimony: five takeaways",
-        "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-        "published": "2026-12-05T04:18:42Z",
-        "description": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang"
-      },
-      {
-        "title": "Nvidia filing delay raises new questions for chip group",
-        "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-        "published": "2026-12-05T02:50:21Z",
-        "description": "Improper ‘tone at the top’ casts doubt over quality of financial reporting"
-      },
-      {
-        "title": "Warren Buffett and the triumph of the casino",
-        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-        "published": "2026-12-05T05:00:56Z",
-        "description": "Value still matters in an era of frothy technology stocks and social media hype"
+        "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+        "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+        "published": "2026-12-05T19:33:59Z",
+        "description": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems"
       },
       {
         "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
         "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
         "published": "2026-12-05T12:00:09Z",
         "description": "The identity of the Midwestern city has for years been tightly bound with its most famous resident"
+      },
+      {
+        "title": "Warren Buffett and the triumph of the casino",
+        "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+        "published": "2026-12-05T05:00:56Z",
+        "description": "Value still matters in an era of frothy technology stocks and social media hype"
       },
       {
         "title": "Suffer more to savour more",
@@ -529,10 +517,22 @@
         "description": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says"
       },
       {
-        "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-        "link": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-        "published": "2026-12-04T17:04:25Z",
-        "description": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action"
+        "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+        "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+        "published": "2026-12-05T21:31:08Z",
+        "description": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper"
+      },
+      {
+        "title": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+        "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+        "published": "2026-12-05T15:37:42Z",
+        "description": "American Ventures Global X hopes to eventually manage $1bn across its various strategies"
+      },
+      {
+        "title": "US military executes Fort Hood murderer by firing squad",
+        "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+        "published": "2026-12-05T21:07:45Z",
+        "description": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009"
       }
     ],
     "restofworld": [
@@ -641,10 +641,16 @@
     "chelsea": [],
     "chelsea_bbc": [
       {
-        "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-05T14:34:01Z",
-        "description": "Chelsea beat 10-man Liverpool 3-0 thanks to goals from Moises Caicedo, Emmanuel Emegha and Estevao - here's how we rated the players, and how you rated them."
+        "title": "'Most complete performance of the season', says Chelsea fan",
+        "link": "https://www.bbc.co.uk/sport/football/videos/cq702n9gpendo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T19:19:11Z",
+        "description": "Chelsea fan Savage Dan reacts to his side's impressive 3-0 win over Liverpool."
+      },
+      {
+        "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-05T16:36:06Z",
+        "description": "Xabi Alonso says Chelsea produced their \"most complete performance of the year\" in a dominant 3-0 win against Liverpool at Stamford Bridge."
       },
       {
         "title": "Is Garnacho's Aston Villa career over?",
@@ -681,63 +687,57 @@
         "link": "https://www.bbc.co.uk/sport/football/articles/cqwy0xk9gz6po?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-02T12:36:30Z",
         "description": "Referee Michael Oliver was correct to award a handball penalty against Morgan Rogers against Leeds, the Premier League's KMI Panel has ruled."
-      },
-      {
-        "title": "Emegha - the poster boy who could save Chelsea",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-02T06:51:25Z",
-        "description": "Striker Emmanuel Emegha's impact has been the one real positive for Chelsea of late - so what's behind this success story and could he replace Joao Pedro?"
       }
     ],
     "chelsea_sky": [],
     "guardianfootball": [
       {
-        "title": "Manchester United’s Premier League match against Coventry delayed by fan protest",
-        "link": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
-        "published": "2026-12-05T12:55:36Z",
-        "description": "Coach stopped as it attempted to leave Carrington base Another protest from fans taking place at Old Trafford Manchester United’s Premier League match against Coventry at Old Trafford on Saturday was delayed after more than 100 protestors prevented the team coach leaving the club’s Carrington training base. A statement from United said:” “Due to unforeseen circumstances today’s kick-off is delayed.” Continue reading..."
+        "title": "Brentford 1-1 Manchester City: Premier League – live",
+        "link": "https://www.theguardian.com/football/live/2026/dec/05/brentford-v-manchester-city-premier-league-live-score-updates",
+        "published": "2026-12-05T22:05:10Z",
+        "description": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Tables | Top scorers | And email Scott Manchester City get the ball rolling. Dias goes long down the right but can’t find Ndiaye. Lewis-Potter gets Brentford’s first touch of the ball. Both sets of fans giving it plenty. The teams are out! Brentford in their red and white stripes, Manchester City in second-choice black with yellow trim. A fine Saturday-night atmosphere, the sort of which Whigfield would doubtless approve. Dee dee na na na. A quick blast of Hey Jude – na na na na n’na naaa – and we’ll be off. Continue reading..."
       },
       {
-        "title": "Manchester United v Coventry delayed by protest; Aston Villa v Crystal Palace: football - live",
-        "link": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
-        "published": "2026-12-05T14:44:57Z",
-        "description": "⚽ Goals and updates from Saturday’s 3pm GMT kick-offs ⚽ Manchester United players blocked at training ground ⚽ Live scores | Latest tables | Top scorers | And mail Taha Not many Leeds fans could have imagined they would be challenging for Europe while Manchester United’s supporters are stopping their team getting to the ground when the Yorkshire side were at the lowest ebb in League One, but here we are. Leeds are unbeaten in 10 at home and could be in fifth at full-time, so there are few reasons to grumble on this side of the pennines. Ipswich, on the other hand, have not won in seven and have forgotten how to play progressive football. Another loss today could put Gary O’Neil in a…"
+        "title": "Manchester United catch Coventry cold as Cunha and Fernandes shrug off delay",
+        "link": "https://www.theguardian.com/football/2026/dec/05/manchester-united-coventry-premier-league-match-report",
+        "published": "2026-12-05T18:45:25Z",
+        "description": "“Not ideal” was Mauricio Pochettino’s pithy take on being stuck at Manchester United’s Carrington training base for “three and a half hours trying to get out” after protesters blockaded the team bus from departing. The players finally arrived at Old Trafford for the delayed 4.35pm kick-off to chants against the Glazer family and Sir Jim Ratcliffe and began bottom of the Premier League due to Crystal Palace leading at Aston Villa. By the close they were up to 18th after returning a display that showed glimpses of Pochettino’s playing style: speed in the press, passing and attack. Continue reading..."
+      },
+      {
+        "title": "England qualify for 2027 Women’s World Cup with cruise past Ukraine",
+        "link": "https://www.theguardian.com/football/2026/dec/05/england-ukraine-womens-world-cup-playoff-second-leg-match-report",
+        "published": "2026-12-05T19:44:36Z",
+        "description": "Playoff final second leg: England 3-0 Ukraine (7-0 on agg) Russo, Mead and Stanway score as Bronze gets 150th cap Tick the checkbox. England have qualified for 2027’s Women’s World Cup and will head to Brazil to join in with next summer’s hotly-anticipated football party after a routine 3-0 win over Ukraine completed a 7-0 aggregate victory. It was a good job qualification was on the line, though, because otherwise the first 75 minutes of Saturday’s relatively processional outing at Wembley would have been largely forgettable. With England already coasting through thanks to their first-leg lead, Alessia Russo tucked in a low, first-time finish from Keira Walsh’s dinked, curling cross in…"
       },
       {
         "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
         "link": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
         "published": "2026-12-05T14:39:32Z",
-        "description": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him deliver his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point. Where has this version of Chelsea been? Alonso was spot on with every tactical call, not least the decision to push Moisés Caicedo back into midfield and put Josh Acheampong next to Levi Colwill in central defence, and the result was his side’s…"
+        "description": "Xabi Alonso is remembered at Liverpool as a player who always made the right decision. The Spaniard’s start to life as a manager in England has been less sure-footed, but every career has its low points and Chelsea will feel better about having Alonso in the dugout after watching him produce his best coaching performance of the season against his old club. Maybe that burst of stoppage-time joy against Crystal Palace really was the turning point. Where has this version of Chelsea been? Alonso was spot on with every tactical call, not least the decision to push Moisés Caicedo back into midfield and put Josh Acheampong next to Levi Colwill in central defence. The result was his side’s purpose…"
       },
       {
-        "title": "De Zerbi is forging steel and style to offer Spurs hope before Arsenal test",
-        "link": "https://www.theguardian.com/football/2026/dec/05/roberto-de-zerbi-tottenham-arsenal-north-london-derby-premier-league",
-        "published": "2026-12-05T08:00:21Z",
-        "description": "Italian manager knows what it is like to watch Tottenham win the derby but champions have fearsome recent record Roberto De Zerbi knows how it feels when the Tottenham Hotspur Stadium is rocking and the team put Arsenal to the sword in the north London derby. The manager was in attendance when it last happened – as a fan. It was May 2022 and the Italian was in charge at Shakhtar Donetsk, although the Ukrainian league had paused after Russia’s full-scale invasion of the country. De Zerbi was in London and with so much riding on the derby – Spurs were fourth in the Premier League, Arsenal fifth – he and a couple of friends thought: why not? Continue reading..."
+        "title": "Wilcox’s fall proves denizens of directors’ box are just as expendable as managers | Jonathan Wilson",
+        "link": "https://www.theguardian.com/football/2026/dec/05/jason-wilcoxs-directors-box-expendable-as-managers",
+        "published": "2026-12-05T20:00:34Z",
+        "description": "Bulwark protecting club owners from blame now extends beyond the woebegone figure in the dugout “I’ll tell you the easiest fackin’ job of the fackin’ lot,” a respected former player said to me a couple of weeks ago. He had done a lot of jobs: he’d been a scout, a coach, a manager, a director of football and a co-commentator. In many ways an old-school football man, although rather more progressive and sensitive than the term might usually imply. “The easiest of the lot is director of football. Just blame all the other fackers when it goes wrong.” For a long time, sporting directors or directors of football were shadowy figures. It wouldn’t quite be true to say they had power without…"
       },
       {
-        "title": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
-        "link": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
-        "published": "2026-12-04T16:08:34Z",
-        "description": "Sarina Wiegman praised ‘a special person and special player’ as the Lionesses prepare to face Ukraine at Wembley Listening to Lucy Bronze discuss her enthusiasm for ice baths, oxygen chambers and “always trying the newest gadgets”, it is no surprise that the 35-year-old is enjoying such longevity in her England career, as she prepares for her 150th cap. The Chelsea defender is England’s third most-capped player and will move within 22 caps of Fara Williams’s all-time Lionesses record of 172 appearances if she lines up against Ukraine at Wembley on Saturday. Bronze could hardly have received higher praise from the England head coach as the pair spoke to the media on Friday. Continue…"
+        "title": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+        "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+        "published": "2026-12-05T20:28:45Z",
+        "description": "Inter rally from 4-1 down to draw 4-4 against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito netting a double after the hosts held a three-goal ⁠lead at half-time. Farès Ghedjemis gave Frosinone an ​early advantage before ‌Marcus Thuram ‌levelled. Frosinone pulled clear with goals from Anthony Oyono, Tomas Bobcek and Alessio Zerbin before the break. This story will be updated Continue reading..."
       },
       {
-        "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
-        "link": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
-        "published": "2026-12-05T06:00:21Z",
-        "description": "The footballer on how he got back to playing and finding a purpose in life after the 2016 disaster, which killed 71 of the 77 people on board “I had to learn to do everything all over again,” Alan Ruschel says. “I had to relearn how to walk, how to run, how to fall and how to get up. I had to relearn everything, everything, everything – absolutely everything. I lost a lot of mobility. I have eight screws and two rods in my spine. I had to reinvent myself as a player. I no longer had the speed I used to have, and my reactions weren’t the same. I knew it was going to be difficult. Very, very difficult.” Ruschel was one of only six survivors of the Chapecoense plane crash on a fateful day in…"
+        "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+        "link": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+        "published": "2026-12-05T17:38:28Z",
+        "description": "For the second time in four days, Crystal Palace were left utterly crestfallen at the death. After squandering three points in stoppage time at Chelsea on Wednesday, here they threw away a 3-0 half-time lead, Aston Villa snatching a point with almost the last kick of the game. In midweek, they led with 93 minutes and 48 seconds showing on the Stamford Bridge clocks, and here with 94 minutes and 56 seconds gone. It was another sickening finale for Thomas Frank, for whom a first point since taking charge last month felt desperately hollow, akin to defeat. All that was left to do after Ibrahim Mbaye recorded his first Villa goal, killing an Emi Buendía corner with his first touch before…"
       },
       {
-        "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
-        "link": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-        "published": "2026-12-04T17:40:39Z",
-        "description": "The Magpies have not won a league Tyne-Wear derby since 2011 but will be favourites when they host Le Bris’s injury-hit side After spending much of his life based within a long goal-kick of Brittany’s coastline Regis Le Bris, is said to be a pretty decent surfer. Sunderland’s manager has certainly spent sufficient time on enough beaches to know that a closeout wave spells big trouble. The term refers to a vertical wall of water that collapses on itself within seconds, frequently wiping out surfers in the process. Avoiding injury invariably depends on an individual’s ability to read the wave and head for the safety of the shore before being hit by its lip as it breaks abruptly from end to…"
-      },
-      {
-        "title": "European football: Bayern scrape past Paderborn as Ulreich evokes memories of late son",
-        "link": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
-        "published": "2026-12-04T23:05:26Z",
-        "description": "Olise strike helps Bayern reclaim top spot in Bundesliga Pobega earns Bologna 1-0 win against Roma in Serie A Bayern Munich scraped past promoted Paderborn 1-0 on Friday to ⁠reclaim top spot in the Bundesliga, with third-choice goalkeeper Sven Ulreich delivering a man-of- the-match performance on a ⁠rare start. They also built on their 6-1 midweek German Cup win ⁠against Hertha Berlin, which had ended a three-match winless run in ​all competitions, and returned to ‌the top of the ‌table on 26 points. Continue reading..."
+        "title": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
+        "link": "https://www.theguardian.com/football/2026/dec/05/fa-cup-second-round-stevenage-exeter-leyton-orient-shrewsbury-burton",
+        "published": "2026-12-05T19:15:48Z",
+        "description": "League Two Exeter beat League One side 3-1 Leicester cruise through with 5-0 win at Dover Exeter’s manager, Matt Taylor, hailed his side for a superb performance in knocking League One Stevenage out of the FA Cup with a 3-1 win at St James Park. Having seen off Huddersfield in round one, it was the second time the League Two side had beaten higher-league opposition. It was no more than they deserved with the outstanding Charlie Cummins, Taylor Perry and Josh Gordon getting their goals. “It was our best performance of the season against a good League One team,” Taylor said. “Winning at Huddersfield was good, but we went one better today. Continue reading..."
       }
     ],
     "spielverlagerung": [
@@ -842,52 +842,52 @@
     ],
     "wagnh": [
       {
-        "title": "The Daily Hilario: Thursday",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174545/the-daily-hilario-december-3rd",
-        "published": "2026-12-03T08:00:34Z",
-        "description": "Oof Oof x2 Highest"
+        "title": "Chelsea 3-0 Liverpool, Premier League: Post-match reaction, ratings",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174614/chelsea-3-0-liverpool-premier-league-post-match-reaction-ratings",
+        "published": "2026-12-05T14:29:42Z",
+        "description": "It was an ominous start to the match, with the in-form Florian Wirtz threatening the goal in the opening seconds and Virgil van Dijk getting away with a foul in the area at the other end for “minimal contact” (so contact). But after those first few minutes, it were the Blues who were much the […]"
       },
       {
-        "title": "Chelsea 2-1 Crystal Palace, Premier League: Post-match reaction, ratings",
-        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174520/chelsea-2-1-crystal-palace-premier-league-post-match-reaction-ratings",
-        "published": "2026-12-02T21:43:14Z",
-        "description": "Just when you think it couldn’t get any worse … it got worse. UPDATE: NO IT DIDN’T! Then again, I’m not sure anyone would’ve really thought that things couldn’t get worse after what we’ve seen in the past several weeks. Chelsea started decently enough, but were not able to break down Palace with any sort […]"
+        "title": "Chelsea vs. Liverpool, Premier League: Confirmed lineups; how to watch",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174605/chelsea-vs-liverpool-premier-league-confirmed-lineups-how-to-watch",
+        "published": "2026-12-05T11:25:27Z",
+        "description": "Some of may still be buzzing from Wednesday night — or at least the last few seconds of what was otherwise another frustrating match from the Blues. Can we do better this time, against much tougher opposition? Xabi Alonso has made a couple interesting choices for the starting lineup, restoring Moisés Caicedo in his proper […]"
       },
       {
-        "title": "Chelsea vs. Crystal Palace, Premier League: Live blog; highlights",
-        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174512/chelsea-vs-crystal-palace-premier-league-confirmed-lineups-how-to-watch",
-        "published": "2026-12-02T19:18:37Z",
-        "description": "The conditions are poor and the vibes are low, but in 90 minutes, we could be feeling a whole lot better … or a whole lot worse, depending on the outcome of these highly paid young men running about a bit. Why do we do this to ourselves? In his attempt to make us happier, […]"
+        "title": "Chelsea fans’ preferred lineup against Liverpool: Estêvão and Mike Penders, but not Cole Palmer",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174601/chelsea-fans-preferred-lineup-against-liverpool-estevao-and-mike-penders-but-not-cole-palmer",
+        "published": "2026-12-05T11:26:38Z",
+        "description": "The people have spoken and they have spoken loud and very clear. Whether Xabi Alonso listens, or shares similar preferences … that we’ll find out in a few hours. But for the people, there is no debate. Estêvão and Mike Penders must start today against Liverpool. The choices were not quite unanimous, but both youngsters […]"
       },
       {
-        "title": "Chelsea fans’ preferred lineup against Crystal Palace: Players in their places",
-        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174507/chelsea-fans-preferred-lineup-against-crystal-palace-players-in-their-places",
-        "published": "2026-12-02T17:11:18Z",
-        "description": "There are a couple big decisions facing Xabi Alonso today as Chelsea take on Crystal Palace. The WAGNH Community have tried to help the manager out by showing him the way. In goal, let’s go with young Mike Penders instead of Emiliano Martínez, who may be experienced but has not covered himself in glory since […]"
+        "title": "The Daily Hilario: Saturday",
+        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174584/the-daily-hilario-december-5th",
+        "published": "2026-12-05T08:02:53Z",
+        "description": "Never Worst Hmm"
       },
       {
-        "title": "The Daily Hilario: Wednesday",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174484/the-daily-hilario-december-2nd",
-        "published": "2026-12-02T08:29:26Z",
-        "description": "Only Left Hmm"
+        "title": "Chelsea vs. Liverpool, Premier League: Preview, team news, how to watch",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174587/chelsea-vs-liverpool-premier-league-preview-team-news-how-to-watch",
+        "published": "2026-12-05T01:05:37Z",
+        "description": "Just a few minutes from time on Wednesday night, the vibes were as low as they have ever been during Xabi Alonso’s tenure, and perhaps even as low as they ever were before at any time during the BlueCo era — and that’s saying something, considering that we’ve had the likes of Graham Potter and […]"
       },
       {
-        "title": "Chelsea vs. Crystal Palace, Premier League: Preview, team news, how to watch",
-        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174488/chelsea-vs-crystal-palace-premier-league-preview-team-news-how-to-watch",
-        "published": "2026-12-02T08:16:38Z",
-        "description": "Well, it is our lot in life to be exposed to yet another Chelsea match so soon after the last one — and there’s another on Saturday, too! — but I suppose we can always hope that the turnaround starts now, as if it were some Christmas miracle come a few weeks too early. The […]"
+        "title": "How should Chelsea line up against Liverpool?",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174580/how-should-chelsea-line-up-against-liverpool",
+        "published": "2026-12-04T16:51:04Z",
+        "description": "There were a lot of things that once again went wrong for Chelsea on Wednesday night, as we faced the very real spectre of a rare defeat against bottom-of-the-table Crystal Palace. But just when the night looked the darkest, our young hero Estêvão came to the rescue, and won it for us with virtually the […]"
       },
       {
-        "title": "The Daily Hilario: Tuesday",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174466/the-daily-hilario-december-1st",
-        "published": "2026-12-01T08:11:06Z",
-        "description": "Another day another United stat Of course Highest"
+        "title": "The Daily Hilario: Friday",
+        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174557/the-daily-hilario-december-4th",
+        "published": "2026-12-04T08:51:56Z",
+        "description": "Oof Well Hopefully it’s good"
       },
       {
-        "title": "How should Chelsea line up against Crystal Palace to snap out of this funk?",
-        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174469/how-should-chelsea-line-up-against-crystal-palace-to-snap-out-of-this-funk",
-        "published": "2026-12-01T06:03:45Z",
-        "description": "Not taking heed of the advice at the end this and every lineup-selection post, Xabi Alonso chose very unwisely over the weekend. And we paid the price dearly with our third consecutive defeat, and fourth in our last five Premier League matches. Some of the manager’s decisions indeed proved very tough to understand or explain […]"
+        "title": "Chelsea 2-1 Crystal Palace, Player Ratings: Estêvão saves the day",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/174564/chelsea-2-1-crystal-palace-player-ratings-estevao-saves-the-day",
+        "published": "2026-12-04T08:50:45Z",
+        "description": "1. ESTÊVÃO (8.5, sub) Estêvão has already delivered two iconic winning goals in the dying seconds of matches at Stamford Bridge in his brief Chelsea career, first against Liverpool and now, about a year later, against Crystal Palace. It’s a funny old game, this football. Ninety minutes of utter dejection, despair, and depression. Ninety seconds […]"
       }
     ],
     "rym": [],
@@ -1667,6 +1667,12 @@
     ],
     "nautilus": [
       {
+        "title": "Chemical Bonds Crucial for Life Discovered on the Asteroid Bennu",
+        "link": "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381/",
+        "published": "2026-12-05T15:00:00Z",
+        "description": "An exciting discovery from samples returned in 2023"
+      },
+      {
         "title": "How Artificial Intelligence Got Its Name",
         "link": "https://nautil.us/how-artificial-intelligence-got-its-name-1287374/",
         "published": "2026-12-05T13:00:00Z",
@@ -1707,12 +1713,6 @@
         "link": "https://nautil.us/gift-these-science-books-this-year-1287323/",
         "published": "2026-12-04T13:00:00Z",
         "description": "Ten titles that could make the perfect presents for the thinkers on your list"
-      },
-      {
-        "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
-        "link": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
-        "published": "2026-12-04T00:30:00Z",
-        "description": "Just how great was he?"
       }
     ],
     "worksinprogress": [],
