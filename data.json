@@ -387,10 +387,22 @@
     "reuters": [],
     "bbc": [
       {
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-19T16:20:25Z",
+        "description": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine."
+      },
+      {
         "title": "Cambridge chancellor denies misconduct towards students after university investigation",
         "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-19T10:25:40Z",
+        "published": "2026-12-19T14:49:15Z",
         "description": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies."
+      },
+      {
+        "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+        "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-19T16:21:38Z",
+        "description": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow."
       },
       {
         "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
@@ -399,31 +411,19 @@
         "description": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\"."
       },
       {
-        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-        "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-18T23:54:54Z",
-        "description": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing."
-      },
-      {
-        "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-        "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-19T00:27:37Z",
-        "description": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny."
-      },
-      {
-        "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-        "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-19T03:33:24Z",
-        "description": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case."
-      },
-      {
-        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
         "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-19T08:04:25Z",
+        "published": "2026-12-19T12:37:58Z",
         "description": "Cinemas in several Chinese cities have also pulled advance screenings."
       },
       {
-        "title": "The best albums and songs of 2026",
+        "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
+        "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-19T13:17:05Z",
+        "description": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme."
+      },
+      {
+        "title": "Your ultimate guide to 2026's best albums and songs - plus the stories behind them",
         "link": "https://www.bbc.co.uk/news/resources/idt-42ea7c0f-7a62-4065-9ad3-b4016b28881d?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-19T00:00:00Z",
         "description": "From Olivia Rodrigo to Boards of Canada, via Phoebe Bridgers and Fontaines DC, these are the artists who defined 2026 in music."
@@ -437,60 +437,66 @@
     ],
     "aljazeera": [
       {
-        "title": "What is the scale of Israel’s ‘operation’ in the occupied West Bank?",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
-        "published": "2026-12-19T11:08:04Z",
-        "description": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'."
+        "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+        "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+        "published": "2026-12-19T15:45:05Z",
+        "description": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory."
       },
       {
-        "title": "Proposed $7bn US weapons deal for Israel: What we know",
-        "link": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
-        "published": "2026-12-19T11:03:33Z",
-        "description": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister."
+        "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+        "published": "2026-12-19T15:11:58Z",
+        "description": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians."
       },
       {
-        "title": "India’s food safety crisis: A growing threat to public health",
-        "link": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss",
-        "published": "2026-12-19T11:00:00Z",
-        "description": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis."
+        "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+        "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+        "published": "2026-12-19T15:11:18Z",
+        "description": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge."
       },
       {
-        "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-        "link": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss",
-        "published": "2026-12-19T10:35:14Z",
-        "description": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering."
+        "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+        "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+        "published": "2026-12-19T14:30:00Z",
+        "description": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game."
       },
       {
-        "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-        "link": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
-        "published": "2026-12-19T10:17:20Z",
-        "description": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms."
+        "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+        "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+        "published": "2026-12-19T14:28:08Z",
+        "description": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk."
       },
       {
-        "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-        "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-        "published": "2026-12-19T08:55:02Z",
-        "description": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs."
+        "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
+        "published": "2026-12-19T14:07:34Z",
+        "description": "Russian strike kills a child in Ukraine’s Zaporizhzhia"
       },
       {
-        "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-        "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-        "published": "2026-12-19T08:53:59Z",
-        "description": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability."
+        "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
+        "published": "2026-12-19T13:41:45Z",
+        "description": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week."
       },
       {
-        "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-        "published": "2026-12-19T08:41:21Z",
-        "description": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million."
+        "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+        "link": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss",
+        "published": "2026-12-19T13:33:31Z",
+        "description": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones."
       }
     ],
     "ft": [
       {
-        "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-        "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-        "published": "2026-12-19T05:00:30Z",
-        "description": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions"
+        "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+        "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
+        "published": "2026-12-19T14:00:00Z",
+        "description": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration"
+      },
+      {
+        "title": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+        "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+        "published": "2026-12-19T11:00:00Z",
+        "description": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic"
       },
       {
         "title": "The big cultural quiz of 2026",
@@ -511,28 +517,22 @@
         "description": "Contempt for novelty is even more important in intellectual life than in investment"
       },
       {
+        "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+        "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+        "published": "2026-12-19T05:00:30Z",
+        "description": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions"
+      },
+      {
+        "title": "China pulls first screenings of ‘Dune: Part Three’",
+        "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+        "published": "2026-12-19T11:39:02Z",
+        "description": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes"
+      },
+      {
         "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
         "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-        "published": "2026-12-18T23:30:31Z",
+        "published": "2026-12-19T14:25:15Z",
         "description": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid"
-      },
-      {
-        "title": "How cyber hackers stole Australia’s Christmas",
-        "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-        "published": "2026-12-18T21:00:09Z",
-        "description": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos"
-      },
-      {
-        "title": "Macquarie hands KCom to lenders after £500mn writedown",
-        "link": "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd",
-        "published": "2026-12-19T05:00:40Z",
-        "description": "Move by Australian financial services group comes as UK broadband sector battles fierce competition and rising borrowing costs"
-      },
-      {
-        "title": "Germany’s Diehl family enters race for TK Elevator business",
-        "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-        "published": "2026-12-19T09:35:09Z",
-        "description": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms"
       }
     ],
     "restofworld": [
@@ -692,16 +692,28 @@
     "chelsea_sky": [],
     "guardianfootball": [
       {
-        "title": "Liverpool v Spurs buildup as festive season kicks off; Mourinho closes door on Endrick exit – matchday live",
-        "link": "https://www.theguardian.com/football/live/2026/dec/19/matchday-live-news-updates-premier-league-wsl-efl",
-        "published": "2026-12-19T11:06:01Z",
-        "description": "⚽ All the latest news before Saturday’s major action ⚽ Today’s fixtures | Tables | Top scorers | Email Billy Arsenal Women have appointed Nick Cushing as their new head coach after paying to release him from his contract at Denver Summit. The Englishman has been speaking to the club’s website … Arsenal is a huge club, one of the biggest in the women’s game. It has set the standard in this country for a long time, and I’ve got massive respect for that history and for everyone who has built it. There’s real quality in this squad. I’ll demand the highest standards from myself, the players and everyone around us. We want to keep improving, keep pushing and ultimately win trophies. That’s what…"
+        "title": "Manchester City v Hull, Leeds v Fulham: Premier League, EFL and more – live",
+        "link": "https://www.theguardian.com/football/live/2026/dec/19/manchester-city-hull-leeds-fulham-bournemouth-coventry-premier-league-updates",
+        "published": "2026-12-19T16:10:06Z",
+        "description": "⚽ Updates from Saturday’s big 3pm kick-offs ⚽ Ten things to look for | Live scores | Tables Rayan Cherki starts a Premier League game for the first time since City’s defeat at Nottingham Forest on 7 November. Hull bring in Mohamed Belloumi for the injured Oli McBurnie. Man City (4-2-3-1) Donnarumma; Khusanov, Dias, Guehi, Gvardiol; Fernandez, Anderson; Ndiaye, Cherki, Doku; Haaland. Continue reading..."
       },
       {
-        "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
-        "link": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
-        "published": "2026-12-19T08:00:32Z",
-        "description": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria midfielder. “In England the weather means it’s not always easy, but if I’m on my bike I’m doing a good thing for myself and for the environment. I’m not a morning person and it helps me to wake up.”…"
+        "title": "Newcastle hit four to crush Brentford after costly Caoimhín Kelleher red card",
+        "link": "https://www.theguardian.com/football/2026/dec/19/brentford-newcastle-premier-league-match-report",
+        "published": "2026-12-19T14:37:51Z",
+        "description": "The rule is simple: if Brentford get to half-time with 11 men, they do not lose. But they did not, with Caoimhín Kelleher sent off after 31 minutes, and so they did. Newcastle inflicted on Keith Andrews’s side their third defeat of the season and pulled level on points with them. They have won four of their past five and the relegation anxiety that was just beginning to sprout at the start of November has been firmly banished. That turnaround has been based on form away from St James’ Park: no side has picked up more away points this season than Newcastle. “We deliver our best in away matches,” said Matthias Jaissle, “but I can’t find a reason why it’s different from playing at home. In…"
+      },
+      {
+        "title": "Championship roundup: Ajala banishes West Ham’s away-day blues at Birmingham",
+        "link": "https://www.theguardian.com/football/2026/dec/19/championship-roundup-birmingham-west-ham-middlesbrough-wolves-stoke",
+        "published": "2026-12-19T14:50:40Z",
+        "description": "Birmingham suffer only second home defeat of season Strugglers Watford cling on for first win since 3 November West Ham put their recent away-day blues behind them to beat Birmingham 2-0 at St Andrew’s. Konstantinos Mavropanos’s eighth league goal of the season and a first from full debutant Josh Ajala sealed their first away win in five games. The visitors, who have now won two in a row, took their chances while Birmingham wasted theirs, having 15 efforts to West Ham’s eight. Continue reading..."
+      },
+      {
+        "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa",
+        "link": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
+        "published": "2026-12-19T15:36:58Z",
+        "description": "Earps saves sixth penalty in four days Chelsea extend lead at top after beating Brighton Former England goalkeeper Mary Earps saved her sixth penalty in four days as London City Lionesses secured a 1-0 win at Aston Villa . Earps recorded an extraordinary five spot-kick saves in the Players Cup shootout win against Bristol City on Wednesday and on Saturday she denied Lynn Wilms five minutes before half-time. Jana Fernández broke the deadlock for the visitors with a six-yard header in the 72nd minute. London City were dealt a thumping 5-1 defeat in their last WSL outing with Earps starting that fixture on the bench. But she was restored to the lineup for the Players Cup win and her penalty…"
       },
       {
         "title": "Hearts have free hit at Ibrox as future Blooms and short-termism saps Old Firm",
@@ -710,34 +722,22 @@
         "description": "Title near-miss was a pointer, not a one-off as Tony Bloom’s influence beds in before trip to leaders Rangers on Sunday It was the wasting of a once-in-a-lifetime opportunity. Or so they said. The epic fallout attached to the conclusion of the last Scottish football season came alongside no shortage of head-shaking. Hearts, with the title in the palm of their hand on matchday 38 of 38, had supposedly jousted with giants as a one-off. This sentiment, often delivered with force by those who have no interest in Glaswegian dominance being threatened, felt lazy in May. Subsequent months have emphasised not only Tony Bloom’s golden touch but that the Hearts story will not dissipate. They remain…"
       },
       {
-        "title": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
-        "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
-        "published": "2026-12-19T04:21:53Z",
-        "description": "Mathías Laborda scores winner after coming on as sub Future of Whitecaps in Vancouver remains uncertain Revolution lose sixth championship game, tying record You’d be forgiven if you witnessed the scenes in Vancouver on Friday night – 54,620 fans singing in full voice for a team playing with purpose and passion – and didn’t realize that the Vancouver Whitecaps, as a club, were in any trouble. Yet Vancouver’s triumph, a 1-0 victory over the New England Revolution that earned them their first MLS Cup, was in many ways nothing short of miraculous. Vancouver rode a 65th-minute goal from Uruguayan defender Mathías Laborda to victory at BC Place, crushing the hopes of the Revolution and erasing…"
+        "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
+        "link": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+        "published": "2026-12-19T15:32:04Z",
+        "description": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint. That’s just how it goes in Vancouver; either grab your umbrella to weather it, or the city will go about its merry way without you. In Friday’s 1-0 win in MLS Cup, their beloved Whitecaps operated with a similar blend of discipline and inevitability – though the figures that delivered the…"
       },
       {
-        "title": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
-        "link": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
-        "published": "2026-12-18T18:39:40Z",
-        "description": "Honor Oak park has a new but old problem: the deceased are running out of space but the living need somewhere to play “The great thing about the dead, they make space for you.” John Updike was good on life and death in the Rabbit books, a family saga filtered through the private thoughts of Harry Angstrom, basketball star turned car salesman gone to seed, out there wandering his natureless showroom thinking about sex, faith, love and the fuel injector system of the 1979 Toyota Camry. While also being obsessed with the dead. At one point Harry calls his departed loved ones benevolent gods, because they move aside and “give you room”. Which is kind of true if the dead aren’t restless or…"
-      },
-      {
-        "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
-        "link": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
-        "published": "2026-12-18T22:16:41Z",
-        "description": "Nicolò Rovella scores twice in leaders’ emphatic 6-2 win Bayern halt losing run with victory against Werder Bremen Lazio tightened their grip on top spot in Serie A on Friday with a thumping 6-2 win at sixth-placed Frosinone . With the statement victory, Gennaro Gattuso’s side remained the only unbeaten team in Europe’s top five leagues. Despite being expected to struggle this season amid a fan boycott and transfer market restrictions, Lazio have defied expectations, and enter the winter break on 42 points. Continue reading..."
+        "title": "Xaver Schlager: ‘We train our body every day but we should also train our mind’",
+        "link": "https://www.theguardian.com/football/2026/dec/19/xaver-schlager-interview-nottingham-forest-football",
+        "published": "2026-12-19T08:00:32Z",
+        "description": "Nottingham Forest’s bookish Austrian midfielder is proving his worth on and off the pitch as Oliver Glasner’s first signing as head coach Xaver Schlager, somewhat on brand, is wearing a plain white T-shirt. He is not one for dazzling designer clothes. Or supercars. In fact, sometimes he pitches up to Nottingham Forest training on two wheels. “I live 10 minutes away, so whether I take the bicycle or the car, it’s the same amount of time … sometimes I’m faster with the bicycle,” says the Austria midfielder. “In England the weather means it’s not always easy, but if I’m on my bike I’m doing a good thing for myself and for the environment. I’m not a morning person and it helps me to wake up.”…"
       },
       {
         "title": "Nick Cushing targets trophies after being appointed Arsenal Women head coach",
         "link": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl-womens-super-league",
         "published": "2026-12-18T17:00:12Z",
         "description": "Cushing signs contract until 2029 to lead Arsenal ‘We want to keep pushing and ultimately win trophies’ Nick Cushing has outlined his ambition to win trophies with Arsenal after being appointed as the Women’s Super League club’s head coach on a contract until the summer of 2029. The 42-year-old Englishman will take charge of Arsenal during the WSL winter break, with his first match being at home to Brighton on 10 January. Continue reading..."
-      },
-      {
-        "title": "‘Dangerous’ Manchester United too good to go down, insists Mikel Arteta",
-        "link": "https://www.theguardian.com/football/2026/dec/18/manchester-united-too-good-to-go-down-insists-mikel-arteta-arsenal",
-        "published": "2026-12-18T15:51:22Z",
-        "description": "Arsenal host relegation-threatened rivals on Sunday ‘When they have to compete they’re going to do it’ Mikel Arteta has backed his old friend Mauricio Pochettino to steer ­Manchester United away from relegation trouble and is wary of underestimating their threat before Sunday’s Premier League meeting at the Emirates Stadium. United won 3-2 at Arsenal last season under Michael Carrick but are yet to pick up a league victory on the road this term. Pochettino, who was a teammate of Arteta’s when the latter spent a season on loan at Paris Saint-Germain as a teenager, replaced Carrick last month and takes United to the Emirates having overseen four defeats in seven games in all competitions.…"
       }
     ],
     "spielverlagerung": [
@@ -842,6 +842,18 @@
     ],
     "wagnh": [
       {
+        "title": "Brighton & Hove Albion WFC 1-2 Chelsea FCW, Women’s Super League: Post-match reaction",
+        "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174970/brighton-hove-albion-wfc-1-2-chelsea-fcw-womens-super-league-post-match-reaction",
+        "published": "2026-12-19T14:40:40Z",
+        "description": "After scoring nine goals across our previous two outings, perhaps we were due a reminder of how difficult it can be to break down some of the Women’s Super League’s less heralded teams. Brighton certainly made us work for our Christmas present this afternoon. Things looked promising when Ellie Carpenter found Wieke Kaptein inside the […]"
+      },
+      {
+        "title": "Brighton & Hove Albion WFC vs. Chelsea FCW, Women’s Super League: Lineups & Game Thread",
+        "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174958/brighton-hove-albion-wfc-vs-chelsea-fcw-womens-super-league-confirmed-lineups-how-to-watch",
+        "published": "2026-12-19T12:44:02Z",
+        "description": "It’s the last outing of 2026 for Chelsea Women today, with the Blues taking a trip to Broadfield Stadium in Crawley to face Brighton. The Seagulls have picked up some steam since last month with two wins and two draws in four matches, including an impressing 1-1 draw away to Manchester United. Both sides had […]"
+      },
+      {
         "title": "The Daily Hilario: Saturday",
         "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174923/the-daily-hilario-december-19th",
         "published": "2026-12-19T07:55:35Z",
@@ -876,18 +888,6 @@
         "link": "https://weaintgotnohistory.sbnation.com/injury-news/174903/moises-caicedo-declared-fit-xabi-alonso-also-optimistic-on-joao-pedro",
         "published": "2026-12-17T17:38:40Z",
         "description": "Xabi Alonso had some good news regarding injuries in today’s pre-match press conference ahead of Monday night’s showdown against Aston Villa, declaring Moisés Caicedo fit and giving a positive update on João Pedro as well. Our main striker has been missing in action for a while, with Chelsea struggling to find consistent scoring in his […]"
-      },
-      {
-        "title": "Sonia Bompastor pleased as Chelsea Women get the job done in Belgium",
-        "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc-women/174887/sonia-bompastor-pleased-as-chelsea-women-get-the-job-done-in-belgium",
-        "published": "2026-12-17T17:27:13Z",
-        "description": "It took until the final matchday of the Champions League league phase for Chelsea Women to really find our scoring touch in Europe. And while the goals from youngsters Nelly Las and Lola Brown were the highlights of our 4-0 win over OH Leuven, perhaps even more impressive was our sixth clean sheet in as […]"
-      },
-      {
-        "title": "The Daily Hilario: Thursday",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/174878/the-daily-hilario-december-17th",
-        "published": "2026-12-17T08:09:30Z",
-        "description": "Only First time since 2012 Hmm"
       }
     ],
     "rym": [],
@@ -1551,16 +1551,16 @@
         "description": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche"
       },
       {
-        "title": "Why catharsis isn’t the answer to anger",
-        "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-        "published": "2026-12-16T11:00:00Z",
-        "description": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
-      },
-      {
         "title": "How to become dirtbag rich",
         "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
         "published": "2026-12-16T11:00:00Z",
         "description": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
+      },
+      {
+        "title": "Why catharsis isn’t the answer to anger",
+        "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+        "published": "2026-12-16T11:00:00Z",
+        "description": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
       },
       {
         "title": "I think about birds",
@@ -1667,6 +1667,18 @@
     ],
     "nautilus": [
       {
+        "title": "Could Environmental DNA — in Air, in Dust — Help Identify Those Who Were at Crime Scenes?",
+        "link": "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759/",
+        "published": "2026-12-19T15:00:00Z",
+        "description": "We shed genetic material all the time, in sloughed-off skin cells and as we breathe or cough. A group of scientists are testing whether detecting those tiny traces could become a forensic tool in carjacking, robberies and more"
+      },
+      {
+        "title": "A Woman Buried in France 23,000 Years Ago Carried Siberian DNA",
+        "link": "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749/",
+        "published": "2026-12-19T13:00:00Z",
+        "description": "It reveals long-distance contacts during the ice age"
+      },
+      {
         "title": "This Instinct May Drive Humans’ Love for Trees",
         "link": "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746/",
         "published": "2026-12-18T22:30:00Z",
@@ -1701,18 +1713,6 @@
         "link": "https://nautil.us/why-baseball-umpires-blow-calls-1287721/",
         "published": "2026-12-18T13:00:00Z",
         "description": "They have beautifully flawed brains, just like us"
-      },
-      {
-        "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
-        "link": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
-        "published": "2026-12-17T23:00:00Z",
-        "description": "Science refutes what Spinal Tap might suggest"
-      },
-      {
-        "title": "Will GLP-1s Help Reduce Emissions?",
-        "link": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
-        "published": "2026-12-17T22:00:00Z",
-        "description": "A new study finds mixed results"
       }
     ],
     "worksinprogress": [],
