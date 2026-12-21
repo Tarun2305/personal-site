@@ -387,6 +387,12 @@
     "reuters": [],
     "bbc": [
       {
+        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-20T22:19:15Z",
+        "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
+      },
+      {
         "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
         "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-20T17:57:08Z",
@@ -399,22 +405,22 @@
         "description": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source."
       },
       {
-        "title": "Briefings against King over Lords plan must stop, says No 10",
-        "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T19:08:49Z",
-        "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
-      },
-      {
         "title": "William drags Christmas tree as family laugh in festive photos",
         "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-20T13:33:23Z",
         "description": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays."
       },
       {
-        "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T15:50:30Z",
-        "description": "Services across the bridge have been suspended as officials inspect the structure for damage."
+        "title": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
+        "link": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-20T21:06:14Z",
+        "description": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London."
+      },
+      {
+        "title": "Watch: Tomasz Schafernaker presents his last forecast for BBC",
+        "link": "https://www.bbc.co.uk/news/videos/ckgeedqwndrro?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-20T23:52:22Z",
+        "description": "Tomasz Schafernaker presented his last BBC weather forecast during the News at Ten programme on Sunday night, after 25 years working for the British broadcaster."
       },
       {
         "title": "Snow is on the way - but will it last until Christmas?",
@@ -423,66 +429,60 @@
         "description": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself"
       },
       {
-        "title": "'Get yourself up here!': Vance calls out heckler after being booed during speech",
-        "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T15:29:13Z",
-        "description": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war."
-      },
-      {
-        "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-        "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-20T13:11:23Z",
-        "description": "Its government releases documents dating back to the 16th Century it says support the historic claim."
+        "title": "Briefings against King over Lords plan must stop, says No 10",
+        "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-20T19:08:49Z",
+        "description": "The Conservatives had called for an investigation after an unnamed government source criticised the monarch."
       }
     ],
     "aljazeera": [
+      {
+        "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+        "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+        "published": "2026-12-21T00:00:00Z",
+        "description": "Top diplomat's comments come as Iranian forces said two more tankers had hit mines and caught fire in Hormuz Strait."
+      },
+      {
+        "title": "Students narrowly escape university fire in Hama, Syria",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+        "published": "2026-12-20T23:46:22Z",
+        "description": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria."
+      },
+      {
+        "title": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+        "published": "2026-12-20T23:32:15Z",
+        "description": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut."
+      },
+      {
+        "title": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+        "link": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+        "published": "2026-12-20T23:31:06Z",
+        "description": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers."
+      },
+      {
+        "title": "Indian mine blast death toll rises to 50 as rescue enters final phase",
+        "link": "https://www.aljazeera.com/news/2026/12/20/indian-mine-blast-death-toll-rises-to-50-as-rescue-enters-final-phase?traffic_source=rss",
+        "published": "2026-12-20T22:28:58Z",
+        "description": "Authorities urged families of missing miners to prepare for the worst, a week after coal mine explosion in West Bengal."
+      },
+      {
+        "title": "What will the end of the UN mission in Lebanon mean?",
+        "link": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+        "published": "2026-12-20T21:16:55Z",
+        "description": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended."
+      },
+      {
+        "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
+        "published": "2026-12-20T20:47:08Z",
+        "description": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass."
+      },
       {
         "title": "Local New York governments sue Trump over Lake Ontario name change",
         "link": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
         "published": "2026-12-20T20:40:02Z",
         "description": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century."
-      },
-      {
-        "title": "Who is Iran’s new oil minister, Hamid Bovard?",
-        "link": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
-        "published": "2026-12-20T20:19:08Z",
-        "description": "Iran's parliament approves Hamid Bovard as oil minister amid mounting US sanctions and energy pressures."
-      },
-      {
-        "title": "US Senate fails to pass defence policy budget maybe breaking 65-year streak",
-        "link": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
-        "published": "2026-12-20T20:01:23Z",
-        "description": "Lawmakers rejected the $1.15 trillion defence bill, marking its fourth congressional defeat this month."
-      },
-      {
-        "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-        "published": "2026-12-20T19:32:57Z",
-        "description": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded."
-      },
-      {
-        "title": "More than 60 Palestinians arrested in Israeli raids on occupied West Bank",
-        "link": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
-        "published": "2026-12-20T18:37:44Z",
-        "description": "The arrests coincided with a string of settler attacks across the territory, as France condemns 'acts of terror'."
-      },
-      {
-        "title": "Manchester United go bottom of Premier League table after defeat to Arsenal",
-        "link": "https://www.aljazeera.com/sports/2026/12/20/manchester-united-go-bottom-of-premier-league-table-after-defeat-to-arsenal?traffic_source=rss",
-        "published": "2026-12-20T18:33:17Z",
-        "description": "Arsenal beat Manchester United 3-2 for a six-point lead at the top of the league as Pochettino's side sink."
-      },
-      {
-        "title": "Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss",
-        "published": "2026-12-20T18:25:29Z",
-        "description": "Protests in Israel against the new government intensify, with over 7,000 protestors blocking Tel Aviv’s Ayalon highway."
-      },
-      {
-        "title": "Chile suspends Anglo American copper mine after toxic river spill",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
-        "published": "2026-12-20T18:09:55Z",
-        "description": "Chile ordered Anglo American's Los Bronces copper mine to suspend its operations after it polluted the Mapocho river."
       }
     ],
     "ft": [
@@ -491,6 +491,12 @@
         "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
         "published": "2026-12-20T11:00:01Z",
         "description": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending"
+      },
+      {
+        "title": "China’s AI industry is in a dark mood",
+        "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+        "published": "2026-12-20T18:00:01Z",
+        "description": "Setbacks severely dented the ability to keep pace with increasingly powerful American models"
       },
       {
         "title": "Europe warned of threat to tax revenues from AI revolution",
@@ -527,12 +533,6 @@
         "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
         "published": "2026-12-20T19:36:20Z",
         "description": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers"
-      },
-      {
-        "title": "Dozens injured in Israel as anti-government protests turn violent",
-        "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
-        "published": "2026-12-20T08:41:59Z",
-        "description": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires"
       }
     ],
     "restofworld": [
@@ -701,7 +701,19 @@
         "title": "Ipswich sack Gary O’Neil after six months with club in Premier League relegation zone",
         "link": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager",
         "published": "2026-12-20T20:03:00Z",
-        "description": "Ipswich without a win in 10 matches Garcia, Pereira and Corberán among contenders Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly to life in the Premier League after returning last season. But they have not won since a 2-1 victory over Fulham on 10 October and dropped to 19th on Sunday after a disastrous 4-0 defeat at Brighton . Continue reading..."
+        "description": "Ipswich without a win in 10 matches Garcia, Pereira and Corberán among contenders Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly to life in the Premier League after returning last season by winning three of their first six games. But they have not won since a 2-1 victory over Fulham on 10 October and dropped to 19th on Sunday after a disastrous 4-0 defeat at Brighton , a fourth consecutive loss in the top flight. Continue reading..."
+      },
+      {
+        "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
+        "link": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
+        "published": "2026-12-20T22:30:17Z",
+        "description": "Chelsea not ready to end winger’s troubled loan spell Emery expected to keep leaving Argentinian out of squad Chelsea have no plans to help Alejandro Garnacho out of his Aston Villa misery during the mid-season transfer window, with Xabi Alonso saying it was “not something that is now for January”. Garnacho has endured a terrible time since he went to Villa from Chelsea in July on a season’s loan with a conditional obligation to make the deal permanent for about £43m. The trigger relates to his number of appearances and Chelsea feel it is easily achievable. It is understood the winger is extremely close to activating it. Continue reading..."
+      },
+      {
+        "title": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+        "link": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+        "published": "2026-12-20T23:51:31Z",
+        "description": "Frenchman now on 25 goals for season as Real Madrid win Freiburg go second in Germany; Napoli left frustrated Real Madrid ⁠kept the gap to the La Liga leaders, Barcelona, ⁠to eight ⁠points ​heading into the winter break after Kylian ⁠Mbappé scored twice in a 3-0 win at ⁠ Deportivo A Coruña on ​Sunday evening. Mbappé opened the scoring with a penalty in ​the 20th minute. The Frenchman added his 25th club goal in all competitions this season ⁠in the 65th minute after Deportivo ​gave ​away possession. With 12 ​minutes remaining, an impressive ​solo ‌effort from ​Jude ​Bellingham wrapped up a comfortable win for the visitors. Continue reading..."
       },
       {
         "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
@@ -716,28 +728,16 @@
         "description": "For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the final minute of normal time, Thierno Barry failed to feast on the rebound of a powerful Tyrique George effort. By that point, Forest were clinging on and Everton trying to make up for lost time. A few minutes earlier James Garner struck a post in search of an equaliser after Harrison Armstrong, a player courted by Forest in the summer and part of a lesser-spotted half-time triple substitution, scored his first Everton goal to ensure a…"
       },
       {
-        "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
+        "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
         "link": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl",
-        "published": "2026-12-20T17:21:13Z",
-        "description": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for further tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester City in the Women’s Super League. The match was paused for just over 10 minutes while the Japan defender received treatment on the pitch. “Unfortunately she’s suffered a neck injury or an injury around that area,” Everton’s head coach, Scott Phelan, told the club’s media channels. “She was assessed by the medical teams [from] both sides on the pitch. Continue reading..."
+        "published": "2026-12-20T21:38:38Z",
+        "description": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester City in the Women’s Super League. Everton later confirmed that she had been discharged with no serious problems and that the defender will be monitored by the club’s medical team over the Christmas break. The match was paused for just over 10 minutes while the Japan international received treatment on the pitch. “Unfortunately she’s suffered a neck injury or an injury around that area,” Everton’s head coach, Scott Phelan, told the club’s media channels.…"
       },
       {
         "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
         "link": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report",
         "published": "2026-12-20T16:37:22Z",
         "description": "Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. For this season, at least. Derek McInnes is presiding over a relentless, powerful Rangers side who are now the legitimate favourites for the title. Similarities between this Rangers team and the Hearts side that McInnes guided to within minutes of the championship in May are obvious. Rangers are now 19 unbeaten, including 17 wins, with the comprehensive dismissal of Hearts notable only for how routine it felt. Continue reading..."
-      },
-      {
-        "title": "How the Guardian ranked the 100 best male footballers in the world 2026",
-        "link": "https://www.theguardian.com/football/2026/dec/20/100-best-male-footballers-in-the-world-2026-methodology-panel",
-        "published": "2026-12-20T08:00:03Z",
-        "description": "Alexandre Pato, Guillermo Ochoa and Leonardo were part of our 237-strong panel to decide this year’s best players As another year of football draws to a close we asked a large group of influential people to vote for their best male footballers of 2026. It has been another momentous 12 months, including the largest ever World Cup, Spain emerging victorious from the 39-day extravaganza. The voting panel as always is headed by a long list of former players including, this year, luminaries such as Leonardo, Dietmar Hamann, Fred, Oscar and Guillermo Ochoa. They are joined by coaches, assistant coaches and more than 200 top journalists from around the globe. Below is a full list of judges.…"
-      },
-      {
-        "title": "Barnsley’s survival hopes take another ‘kick in the teeth’ after dramatic derby defeat",
-        "link": "https://www.theguardian.com/football/2026/dec/20/barnsley-league-one-huddersfield-feature",
-        "published": "2026-12-20T08:00:04Z",
-        "description": "Beaten 4-3 by leaders Huddersfield, troubled Tykes are bottom of the third tier with no win in 17 league games It has been a running theme for Barnsley this season: they play well, but they do not win games. It has been the same old story since their last league victory on 2 September, 17 games ago. If Tykes fans thought they had suffered enough this season, a 4-3 home defeat by Yorkshire rivals Huddersfield on Saturday in a game they had led 2-0, and then looked to have nicked a point from, was the latest in a miserable run. It keeps them firmly bottom of League One, eight points from the last safe spot. With a litany of concerns in the boardroom, the opening 21 minutes between the best…"
       }
     ],
     "spielverlagerung": [
@@ -1551,16 +1551,16 @@
         "description": "When almost any behaviour can be read as a hidden symptom, diagnosis loses its meaning and people can get mislabelled - by Ben Lovett Read on Psyche"
       },
       {
-        "title": "Why catharsis isn’t the answer to anger",
-        "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
-        "published": "2026-12-16T11:00:00Z",
-        "description": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
-      },
-      {
         "title": "How to become dirtbag rich",
         "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
         "published": "2026-12-16T11:00:00Z",
         "description": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche"
+      },
+      {
+        "title": "Why catharsis isn’t the answer to anger",
+        "link": "https://psyche.co/notes-to-self/why-punching-and-ranting-wont-help-your-anger",
+        "published": "2026-12-16T11:00:00Z",
+        "description": "Venting or lashing out when you’re riled up feels like it should help, yet the research points to a better approach - by Amy Arthur Read on Psyche"
       },
       {
         "title": "I think about birds",
