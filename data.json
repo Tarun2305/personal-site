@@ -387,110 +387,116 @@
     "reuters": [],
     "bbc": [
       {
-        "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-        "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T13:35:20Z",
-        "description": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August."
+        "title": "England faces more water restrictions this summer unless heavy rain falls",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T05:08:33Z",
+        "description": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full."
       },
       {
-        "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+        "title": "Hezbollah's top military commander killed in Israeli air strike",
         "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T00:38:41Z",
+        "published": "2026-12-27T06:48:17Z",
         "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month."
       },
       {
-        "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-        "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T00:40:13Z",
-        "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway."
+        "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+        "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T07:58:57Z",
+        "description": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted."
       },
       {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-        "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T16:48:08Z",
-        "description": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched."
+        "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+        "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T11:17:00Z",
+        "description": "Services are expected to be \"exceptionally busy\", rail authorities have said."
       },
       {
-        "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
-        "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T16:34:51Z",
-        "description": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels."
+        "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+        "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T12:01:12Z",
+        "description": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October."
       },
       {
-        "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-        "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-27T02:07:06Z",
-        "description": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour."
+        "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
+        "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-27T06:23:46Z",
+        "description": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey."
       },
       {
-        "title": "Rare 'wave clouds' captured along Antrim coast on Christmas Day",
-        "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-26T13:18:48Z",
-        "description": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea."
-      },
-      {
-        "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+        "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
         "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-26T23:51:05Z",
-        "description": "How much attention did you pay to what happened in the world over the past seven days?"
+        "description": "How much attention did you pay to what happened in the world between July and September?"
+      },
+      {
+        "title": "Korean food is having a global moment but is struggling at home",
+        "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-26T23:05:52Z",
+        "description": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive."
       }
     ],
     "aljazeera": [
       {
-        "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-        "published": "2026-12-27T03:21:40Z",
-        "description": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce."
+        "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+        "link": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
+        "published": "2026-12-27T12:13:07Z",
+        "description": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval."
       },
       {
-        "title": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-        "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-        "published": "2026-12-27T03:11:59Z",
-        "description": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says."
+        "title": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+        "link": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+        "published": "2026-12-27T11:35:26Z",
+        "description": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains."
       },
       {
-        "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-        "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-        "published": "2026-12-27T02:30:37Z",
-        "description": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation."
+        "title": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+        "published": "2026-12-27T11:34:26Z",
+        "description": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo."
       },
       {
-        "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-        "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-        "published": "2026-12-27T01:53:44Z",
-        "description": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport."
+        "title": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+        "link": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+        "published": "2026-12-27T11:29:28Z",
+        "description": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside."
       },
       {
-        "title": "Clashes erupt at anti-government protests in Israel",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-        "published": "2026-12-27T01:37:04Z",
-        "description": "Thousands joined anti-government protests in Tel Aviv on Saturday."
+        "title": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+        "link": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+        "published": "2026-12-27T11:24:35Z",
+        "description": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'."
       },
       {
-        "title": "Arab bus driver attacked by group of yeshiva Jews",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-        "published": "2026-12-27T00:12:17Z",
-        "description": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday."
+        "title": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+        "published": "2026-12-27T11:16:44Z",
+        "description": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon."
       },
       {
-        "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-        "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-        "published": "2026-12-27T00:00:02Z",
-        "description": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies."
+        "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+        "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+        "published": "2026-12-27T11:11:06Z",
+        "description": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns."
       },
       {
-        "title": "Iran war live: Israel claims attack on Hezbollah commander near Beirut",
-        "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
-        "published": "2026-12-27T00:00:00Z",
-        "description": "Israel's military claims attack on Hezbollah chief of staff as the group's supporters resume protests in Beirut."
+        "title": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+        "link": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+        "published": "2026-12-27T11:09:07Z",
+        "description": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release."
       }
     ],
     "ft": [
       {
-        "title": "Global real house prices suffer longest losing streak since 2008",
-        "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
-        "published": "2026-12-26T14:00:09Z",
-        "description": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies"
+        "title": "Wall Street’s value stocks beat growth by widest margin in decades",
+        "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+        "published": "2026-12-27T05:00:20Z",
+        "description": "Stocks seen as protection against downturns have soared as AI rally has unwound"
+      },
+      {
+        "title": "Inside Ukraine’s $12bn scam call centre industry",
+        "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
+        "published": "2026-12-27T05:00:11Z",
+        "description": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld"
       },
       {
         "title": "Japan’s infrastructure ‘time bombs’",
@@ -499,34 +505,34 @@
         "description": "A spending squeeze and labour shortages are making it harder to maintain ageing networks"
       },
       {
-        "title": "Stop checking your phone and embrace Twixtmas",
-        "link": "https://www.ft.com/content/fb024cb9-e264-4503-aa32-9ee89e0f63e3",
-        "published": "2026-12-26T05:00:20Z",
-        "description": "We must protect these soft-bellied days as the last refuge of the value of doing as little as possible"
+        "title": "Can a bit more discipline liberate me in 2027?",
+        "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
+        "published": "2026-12-27T05:00:20Z",
+        "description": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free"
       },
       {
-        "title": "Russia launches missile strikes on Ukraine as ceasefire ends",
-        "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-        "published": "2026-12-26T13:23:33Z",
-        "description": "At least one person killed and 13 injured as parts of Kyiv were left without power and water"
+        "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+        "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+        "published": "2026-12-27T10:27:15Z",
+        "description": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv"
       },
       {
-        "title": "Amazon falls further behind Starlink in satellite internet race",
-        "link": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900?syn-25a6b1a6=1",
-        "published": "2026-12-26T05:00:10Z",
-        "description": "Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos’s Blue Origin"
+        "title": "Gazans repay loans for destroyed homes",
+        "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
+        "published": "2026-12-27T05:00:11Z",
+        "description": "Palestinian banks are deducting payments for assets that often no longer exist"
       },
       {
-        "title": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
-        "link": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921?syn-25a6b1a6=1",
-        "published": "2026-12-26T05:00:20Z",
-        "description": "The Gripen jet has made Sweden the envy of Europe as fellow Nato members try to build next-generation fighters"
+        "title": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+        "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+        "published": "2026-12-27T05:00:11Z",
+        "description": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss"
       },
       {
-        "title": "Forget humanoids for routine factory work, says Japanese robotics boss",
-        "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-        "published": "2026-12-27T02:00:10Z",
-        "description": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief"
+        "title": "Serbs vote for president to succeed Vučić in new political era",
+        "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+        "published": "2026-12-27T11:44:46Z",
+        "description": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast"
       }
     ],
     "restofworld": [
@@ -686,6 +692,12 @@
     "chelsea_sky": [],
     "guardianfootball": [
       {
+        "title": "Coventry City v Chelsea: Premier League – live",
+        "link": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+        "published": "2026-12-27T12:00:52Z",
+        "description": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael The Frank Lampard Derby. The Coventry manager didn’t quite have the longevity of Ron Harris and probably didn’t hit the highs of Prime Eden Hazard in terms of individual brilliance but he is still (probably) Chelsea’s greatest ever player and remains an icon of the London club and the away fans that make the trip to the CBS Arena today. Lampard also managed Chelsea to some success but has really blossomed as a manager at Coventry. The Sky Blues, tipped pre-season as relegation fodder, are three points clear of the drop zone and have given themselves a real chance of survival as we near the…"
+      },
+      {
         "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
         "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
         "published": "2026-12-26T22:11:36Z",
@@ -722,16 +734,10 @@
         "description": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa. An eventual 4-0 defeat here means Fulham have gone nine league games without a win. And stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. “We have a philosophy, we always play in the way we want to play, we always try to be brave. And we didn’t do it tonight,” a haunted looking Arbeloa said at his…"
       },
       {
-        "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
-        "link": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
-        "published": "2026-12-26T15:14:46Z",
-        "description": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing relegation rivals Sunderland three days later as United aim to build momentum going into a busy period of fixtures. United have overseen improvement in performances but the Argentinian has overseen five defeats in his six Premier League games in charge. Continue reading..."
-      },
-      {
-        "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-        "link": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-        "published": "2026-12-26T14:49:08Z",
-        "description": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s stadium. But every now and then an unfortunate figure makes light of such meticulous refining by doing something as simple as kicking a ball in the wrong net when absolutely no one expects it. That will also do the job just fine. Continue reading..."
+        "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+        "link": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+        "published": "2026-12-26T17:19:19Z",
+        "description": "Leaders secure 10th successive win in all competitions Celtic’s late equaliser denies Motherwell historic victory Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park. Already buoyed by Celtic’s draw with Motherwell earlier on Boxing Day, Rangers made a rapid start when the defender Emmanuel Fernandez headed them into the lead after six minutes. The referee, David Dickson, overturned a penalty decision he had awarded in favour of the away side, but Ryan Naderi doubled Rangers’ lead just past the half-hour mark. Continue reading..."
       }
     ],
     "spielverlagerung": [
@@ -836,6 +842,24 @@
     ],
     "wagnh": [
       {
+        "title": "Chelsea fans’ preferred lineup against Coventry City: Maxence Lacroix and João Pedro back!",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/175155/chelsea-fans-preferred-lineup-against-coventry-city-maxence-lacroix-and-joao-pedro-back",
+        "published": "2026-12-27T09:07:23Z",
+        "description": "There is the cliche of never changing a winning team. Does the converse apply, too? Always change a losing team! Regardless, Xabi Alonso will have at least one injury-enforced change to deal with as Levi Colwill will miss out due to suspension. The replacement picked was overwhelmingly Maxence Lacroix, with the likes of Wesley Fofana […]"
+      },
+      {
+        "title": "The Daily Hilario: Sunday",
+        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175139/the-daily-hilario-december-27th",
+        "published": "2026-12-27T08:19:20Z",
+        "description": "Errors Winless Unbeaten"
+      },
+      {
+        "title": "Coventry City vs. Chelsea, Premier League: Preview, team news, how to watch",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/175135/coventry-city-vs-chelsea-premier-league-preview-team-news-how-to-watch",
+        "published": "2026-12-27T06:30:49Z",
+        "description": "The holidays are a time for family and so it’s rather appropriate that on this festive weekend, we get to visit with Uncle Super Frank, currently stationed in Coventry (alongside assistants Joe Edwards and Chris Jones). It was an awkward goodbye last time we were together with Frank, as he took the post-Graham Potter interim […]"
+      },
+      {
         "title": "Unai Emery confirms Alejandro Garnacho ‘wants to leave’ Aston Villa",
         "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc-loanees/175129/unai-emery-confirms-alejandro-garnacho-wants-to-leave-aston-villa",
         "published": "2026-12-26T20:57:30Z",
@@ -864,24 +888,6 @@
         "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc/175099/official-mike-penders-signs-new-long-term-chelsea-contract",
         "published": "2026-12-25T08:13:59Z",
         "description": "Mike Penders has put pen to paper on a new long-term Chelsea contract, the club announced yesterday, tying the young goalkeeper to the organization through 2033. Of course, the 21-year-old was already contracted to the club through 2032, though presumably this new deal comes with a wage increase as well as a sign of our […]"
-      },
-      {
-        "title": "João Pedro ‘feeling fine’; Reece James and Jorrel Hato nearing returns as well",
-        "link": "https://weaintgotnohistory.sbnation.com/injury-news/175096/joao-pedro-feeling-fine-reece-james-and-jorrel-hato-nearing-returns-as-well",
-        "published": "2026-12-25T07:56:09Z",
-        "description": "One of the very few positives from Monday’s 2-0 defeat against Aston Villa was the return of João Pedro from injury. JP had been out since the middle of October and his absence had greatly affected out attacking efficiency. Young Emmanuel Emegha did eventually emerge as a capable deputy, but then he went down with […]"
-      },
-      {
-        "title": "The Daily Hilario: Thursday",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175078/the-daily-hilario-december-24th",
-        "published": "2026-12-24T08:23:01Z",
-        "description": "Candidate Wow Hmm"
-      },
-      {
-        "title": "Chelsea 0-2 Aston Villa, Player Ratings: Bah, humbug",
-        "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc/175081/chelsea-0-2-aston-villa-player-ratings-bah-humbug",
-        "published": "2026-12-24T08:22:46Z",
-        "description": "1. ROMÉO LAVIA (5.7) No one emerged with any real credit from this game, but it’s still nice to be able to call on Roméo Lavia with this sort of regularity (ninth straight start). This is now his third Man of the Match, which is the most on the team. I suppose the one knock […]"
       }
     ],
     "rym": [],
@@ -1579,6 +1585,12 @@
     "thepoint": [],
     "publicdomainreview": [
       {
+        "title": "Top 10 Most Read Pieces from 2026",
+        "link": "https://publicdomainreview.org/blog/2026/12/top-10-most-read-pieces-from-2026",
+        "published": "2026-12-27T09:49:00Z",
+        "description": "From Renaissance dogs to magical study aids, a rundown of the ten most read pieces we published this year."
+      },
+      {
         "title": "“Can You Feel the Angel?”: Rilke in Spain and the Spirit World",
         "link": "https://publicdomainreview.org/essay/rilke-in-spain-and-the-spirit-world",
         "published": "2026-12-09T15:31:00Z",
@@ -1619,12 +1631,6 @@
         "link": "https://publicdomainreview.org/essay/bickering-buildings",
         "published": "2026-11-24T15:36:00Z",
         "description": "The churches of Athens had much to say in 1854, when an anonymous author staged a squabble between them in newsprint. Nikos Magouliotis eavesdrops on this chatter, finding personified anxieties about Greek architectural identity, foreign influence, and the newly formed nation’s relation to its past."
-      },
-      {
-        "title": "“What Has He Done to Deserve This?”: American Anti-Metric Cartoon from 1917",
-        "link": "https://publicdomainreview.org/collection/anti-metric-cartoon",
-        "published": "2026-11-24T15:34:00Z",
-        "description": "A cartoon illustrating the supposedly devastating effects of introducing the metric system to the United States."
       }
     ],
     "quanta": [
