@@ -387,16 +387,40 @@
     "reuters": [],
     "bbc": [
       {
+        "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+        "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T22:01:34Z",
+        "description": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027."
+      },
+      {
+        "title": "Energy bills rise for millions as new price cap kicks in",
+        "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T00:03:35Z",
+        "description": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment."
+      },
+      {
         "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
         "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
         "published": "2026-12-31T17:53:40Z",
         "description": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley."
       },
       {
-        "title": "Trump signs legislation to ban Chinese cars from US market",
-        "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T07:20:23Z",
-        "description": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs."
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T23:49:15Z",
+        "description": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
+      },
+      {
+        "title": "Child killer Mary Bell has died",
+        "link": "https://www.bbc.co.uk/news/articles/c5wyy0elmz9yo?at_medium=RSS&at_campaign=rss",
+        "published": "2026-12-31T21:54:34Z",
+        "description": "Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968."
+      },
+      {
+        "title": "Lifelong smoking ban for under-18s starts in UK",
+        "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T00:03:29Z",
+        "description": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers."
       },
       {
         "title": "'This is no way to live': Cubans call for change after US strikes",
@@ -405,98 +429,74 @@
         "description": "Cubans in Havana tell the BBC about what change they wish to see in their country."
       },
       {
-        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-        "link": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T10:11:44Z",
-        "description": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
-      },
-      {
-        "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-        "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T12:34:04Z",
-        "description": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year."
-      },
-      {
-        "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-        "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T12:33:17Z",
-        "description": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday."
-      },
-      {
-        "title": "Mother found dead at Dulwich home helped women flee violence, family say",
-        "link": "https://www.bbc.co.uk/news/articles/cqvggpd251g3o?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T15:45:42Z",
-        "description": "Melanie Carew's family say she \"always believed in the best of people\", after her death on Monday."
-      },
-      {
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-        "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-        "published": "2026-12-31T14:55:56Z",
-        "description": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said."
+        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+        "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "published": "2027-01-01T01:08:55Z",
+        "description": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
       }
     ],
     "aljazeera": [
       {
-        "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-        "link": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
-        "published": "2026-12-31T18:20:35Z",
-        "description": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing."
+        "title": "Nigeria recalls UN ambassador over Cuba remarks",
+        "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+        "published": "2027-01-01T01:34:18Z",
+        "description": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba."
       },
       {
-        "title": "Cuba deploys military vehicle in Havana after US strike",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
-        "published": "2026-12-31T18:16:35Z",
-        "description": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard."
+        "title": "European leaders address war, economic challenges in New Year messages",
+        "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+        "published": "2027-01-01T01:05:39Z",
+        "description": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households."
       },
       {
-        "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-        "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
-        "published": "2026-12-31T18:13:52Z",
-        "description": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah."
+        "title": "Betting on the Cuba strike: What we know",
+        "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+        "published": "2027-01-01T00:58:06Z",
+        "description": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack."
       },
       {
-        "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-        "link": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-        "published": "2026-12-31T18:01:29Z",
-        "description": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square."
+        "title": "Kenya aid cuts deepen refugee hunger",
+        "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+        "published": "2027-01-01T00:32:37Z",
+        "description": "More than 625,000 refugees risk losing food assistance as funding runs short."
       },
       {
-        "title": "2026 in review: Wars, elections and the year’s biggest stories",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
-        "published": "2026-12-31T17:06:28Z",
-        "description": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine."
+        "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+        "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
+        "published": "2027-01-01T00:17:15Z",
+        "description": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour."
       },
       {
-        "title": "What’s next for the global economy in 2027?",
-        "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
-        "published": "2026-12-31T17:00:00Z",
-        "description": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027."
+        "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+        "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
+        "published": "2027-01-01T00:16:17Z",
+        "description": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran."
       },
       {
-        "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-        "link": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
-        "published": "2026-12-31T16:58:52Z",
-        "description": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014."
+        "title": "Danes brave icy North Sea for New Year’s Eve swim",
+        "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
+        "published": "2027-01-01T00:06:57Z",
+        "description": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea."
       },
       {
-        "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-        "link": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss",
-        "published": "2026-12-31T16:33:09Z",
-        "description": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad."
+        "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+        "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
+        "published": "2027-01-01T00:00:00Z",
+        "description": "Iran warns of an “immediate and unlimited response” to any aggression, rejecting the idea of a limited war."
       }
     ],
     "ft": [
       {
-        "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-        "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
-        "published": "2026-12-31T18:08:29Z",
-        "description": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East"
+        "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+        "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+        "published": "2026-12-31T23:41:46Z",
+        "description": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis"
       },
       {
-        "title": "Copper surges after Trump imposes new tariff",
-        "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
-        "published": "2026-12-31T09:49:40Z",
-        "description": "15% levy on refined metal to take effect in January"
+        "title": "US stocks post slim gains in worst year since 2022",
+        "link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+        "published": "2026-12-31T21:03:17Z",
+        "description": "Rising interest rates and worries over AI spending have brought a storming rally to a screeching halt"
       },
       {
         "title": "The new faces of American populism",
@@ -505,34 +505,34 @@
         "description": "Blue-collar Democrats are taking on Washington"
       },
       {
-        "title": "Happy families make better businesses",
-        "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
-        "published": "2026-12-31T12:00:08Z",
-        "description": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together"
-      },
-      {
         "title": "My top 10 investing ‘duhs’ of 2026",
         "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
         "published": "2026-12-31T13:00:07Z",
         "description": "Always obvious in retrospect, these universal notes to self are still good to remember"
       },
       {
-        "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+        "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+        "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+        "published": "2026-12-31T23:03:47Z",
+        "description": "Traders fret over spectre of fresh flare-up of hostilities in the Middle East"
+      },
+      {
+        "title": "Why China is worried about AI’s encryption threat",
+        "link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+        "published": "2027-01-01T01:00:17Z",
+        "description": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model"
+      },
+      {
+        "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
         "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
         "published": "2026-12-31T17:32:38Z",
         "description": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable"
       },
       {
-        "title": "Activist short sellers enjoy revival as AI trade unravels",
-        "link": "https://www.ft.com/content/54b703a2-39d9-42c5-94cc-7222caf99e3a?syn-25a6b1a6=1",
-        "published": "2026-12-31T05:00:09Z",
-        "description": "Biggest fall since 2022 in shares of companies targeted by campaigners"
-      },
-      {
-        "title": "‘Beaten and exhausted’: hedge funds suffer in AI rout",
-        "link": "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
-        "published": "2026-12-31T05:00:27Z",
-        "description": "Managers are on track for their worst year since 2022 tech stock sell-off"
+        "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+        "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+        "published": "2026-12-31T11:00:07Z",
+        "description": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries"
       }
     ],
     "restofworld": [
@@ -692,10 +692,34 @@
     "chelsea_sky": [],
     "guardianfootball": [
       {
+        "title": "Premier League: 10 things to look out for this weekend",
+        "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+        "published": "2027-01-01T00:00:05Z",
+        "description": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears and bolstering hopes of West Yorkshire hosting European football for the first time in 25 years. “I’ll keep playing Europe down,” says the Leeds manager, Daniel Farke. “There’s many steps still to do. I’m realistic and not naive. But it’s been an amazing 2026 and it’s important to enjoy and value it a bit before we go full steam into the new Year.” While Farke describes his…"
+      },
+      {
+        "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+        "link": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+        "published": "2027-01-01T00:00:05Z",
+        "description": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to light up our January. That means the humble Mill is back too, and we’ll start with our favourite grist providers, Manchester United . It seems home wins over Nottingham Forest and Sunderland weren’t quite enough to convince Mauricio Pochettino that his squad doesn’t need major investment this month. United’s shortlist includes Igor Matanovic , whose goals are leading Freiburg’s…"
+      },
+      {
         "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
         "link": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
         "published": "2026-12-31T17:43:10Z",
         "description": "Forward cut ties with United in September Madrid confirm 16-year-old joining their academy Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September. United did not want to lose the forward, who signed for the academy in 2022, but once it became clear he was determined to depart they acted to ensure the process was as smooth as possible. Continue reading..."
+      },
+      {
+        "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+        "link": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+        "published": "2026-12-31T21:00:19Z",
+        "description": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English clubs. However, the clause increases by €10m (£8m) on 15 January and the Merseyside club have made their move. Fernández has scored 10 times in 18 matches this season, including nine goals in the league, and David Moyes is desperate for reinforcements up front. A shambolic summer transfer window left him with just the raw Thierno Barry, who has 13 goals so far –, including…"
+      },
+      {
+        "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+        "link": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+        "published": "2026-12-31T22:14:30Z",
+        "description": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton on 1 December, and missed the team’s Carabao Cup quarter-final defeat by Everton two weeks ago. Continue reading..."
       },
       {
         "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
@@ -710,34 +734,10 @@
         "description": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no one wanted to know me,” he said. “A lot of people wrote me off.” That included many Everton fans who had pretty much given up on a seemingly injury-prone player, the scorer of only 12 Premier League goals across his final three seasons on Merseyside. Continue reading..."
       },
       {
-        "title": "January transfer window 2027: what every Premier League club wants",
-        "link": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-        "published": "2026-12-31T07:00:46Z",
-        "description": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have suggested Arsenal need something different. They are targeting Antonio Nusa but the Norway forward will not come cheap: RB Leipzig value him at €100m (£83.5m) and have said he won’t be sold in January . Arsenal have also been linked with Brentford’s Kevin Schade and Alphadjo Cisse of Milan. Arteta has insisted the club…"
-      },
-      {
-        "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-        "link": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-        "published": "2026-12-31T13:13:57Z",
-        "description": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an initial deal until June 2029, with an option to extend for another two years. Under Fifa regulations, players under 18 are not permitted to sign a professional contract for longer than three years. Agreement for the deal was reached last January but it couldn’t be signed until he turned 17. Continue reading..."
-      },
-      {
-        "title": "January transfer window 2027: what every Women’s Super League club wants",
-        "link": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
-        "published": "2026-12-31T11:25:48Z",
-        "description": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start to the season followed by the announcement of Nick Cushing’s return to the Women’s Super League as her replacement. With the club having signed eight players in the summer before struggling to make all the puzzle pieces fit, there is unlikely to be much movement. A high-quality defensive midfielder could be a hole they are looking to fill, with one eye on life after the…"
-      },
-      {
-        "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-        "link": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-        "published": "2026-12-31T13:38:59Z",
-        "description": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note. I want my five pints of Kronenbourg before desperately failing to kiss anyone as the clock strikes midnight and proceeding to vomit in a bush or fall asleep on Parker’s Piece on the walk home. If they don’t get past the bouncers, I guess we’ll all go to the Granta. For comparison, three years ago I saw in the new year working on TalkSport. Sunday morning UK time,…"
-      },
-      {
-        "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
-        "link": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
-        "published": "2026-12-31T11:38:47Z",
-        "description": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side struggled through a seven-match stretch without a victory. In their 2026 finale, Bournemouth bucked that troubling trend with a 2-0 win at Crystal Palace that flattered the hosts. The visitors were largely in control throughout Wednesday’s game, outshooting Palace 20-8 and racking up an xG of 3.01 to Palace’s 0.65. David Brooks provided the breakthrough before Justin Kluivert…"
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "link": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published": "2026-12-31T09:24:54Z",
+        "description": "Reasons cited include stadiums and training pitches Women’s team get £1m a year from John Coates and club Stoke City say their women’s team will not apply for promotion to Women’s Super League 2, despite sitting third in tier three at the halfway stage of the season. Steph Wakelin, the club’s women and girls’ performance director, gave a number of reasons in an in-house interview , including stadiums, availability of pitches at their training ground and what she called a “massive jump” in staffing and operational requirements. Continue reading..."
       }
     ],
     "spielverlagerung": [
@@ -842,6 +842,12 @@
     ],
     "wagnh": [
       {
+        "title": "Ipswich Town 0-4 Chelsea, Player Ratings: Moisés Caicedo, Goal Machine",
+        "link": "https://weaintgotnohistory.sbnation.com/premier-league/175262/ipswich-town-0-4-chelsea-player-ratings-moises-caicedo-goal-machine",
+        "published": "2027-01-01T00:50:56Z",
+        "description": "1. MOISÉS CAICEDO (8.9) Chelsea scored two spectacular goals and two goals that had more to do with Ipswich Town’s sloppy defending than any skill from our end. Caicedo had one of each, opening the scoring from a corner and then doubling our lead with a spectacular volley, also from a corner. Of course, it’s […]"
+      },
+      {
         "title": "The Daily Hilario: Thursday",
         "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175249/the-daily-hilario-december-31st",
         "published": "2026-12-31T08:01:49Z",
@@ -882,12 +888,6 @@
         "link": "https://weaintgotnohistory.sbnation.com/chelsea-fc/175208/wesley-fofana-apologizes-to-chelsea-fans",
         "published": "2026-12-29T20:04:08Z",
         "description": "Belated would be an understatement, but Wesley Fofana has, at long last, made a token effort to apologize to the fans for his comments in a podcast interview back in November. This is all performative of course, and I don’t imagine there’s any real way back for him with the fanbase at large, apology or […]"
-      },
-      {
-        "title": "The Daily Hilario: Folding Ideas",
-        "link": "https://weaintgotnohistory.sbnation.com/bobby-ramblings/175202/the-daily-hilario-folding-ideas",
-        "published": "2026-12-29T08:36:23Z",
-        "description": "Only a few days left of the old year. Better make them count, before they go away never to come back! Favorite 2026 Chelsea memory? It’s been a rough year. Maybe the win against Leeds in the FA Cup semifinal? Talk amongst yourselves. Or, if y’all don’t feel like talking, there’s a new Folding Ideas […]"
       }
     ],
     "rym": [],
@@ -1349,6 +1349,12 @@
     ],
     "filmstage": [
       {
+        "title": "The Best Movie Posters of 2026",
+        "link": "https://thefilmstage.com/the-best-movie-posters-of-2026/",
+        "published": "2026-12-31T19:18:26Z",
+        "description": "Due to the unfortunate prevalence of generative AI in artistic spaces online, I made a concerted effort this year to scour Instagram (an entity riddled with its own issues) and follow as many movie poster artists as possible to directly keep tabs on their work. Whether the art they share is official, licensed, or fan […]"
+      },
+      {
         "title": "John Fink’s Top 10 Films of 2026",
         "link": "https://thefilmstage.com/john-finks-top-10-films-of-2026/",
         "published": "2026-12-31T18:15:09Z",
@@ -1389,12 +1395,6 @@
         "link": "https://thefilmstage.com/blake-simons-top-10-films-of-2026/",
         "published": "2026-12-28T14:00:00Z",
         "description": "Following The Film Stage’s collective top 50 films of 2026, as part of our year-end coverage, our contributors are sharing their personal top 10 lists. There must have been something in the air this year, because 2026 in cinema was all about sex. The summer heatwave provided the perfect catalyst for this trend to crescendo, spurring us […]"
-      },
-      {
-        "title": "Christopher Schobert’s Top 10 Films of 2026",
-        "link": "https://thefilmstage.com/christopher-schoberts-top-10-films-of-2026/",
-        "published": "2026-12-27T14:00:00Z",
-        "description": "Following The Film Stage’s collective top 50 films of 2026, as part of our year-end coverage, our contributors are sharing their personal top 10 lists. The greatest four minutes I saw in 2026 did not come from a film at all—it was the music video for Olivia Rodrigo’s “Drop Dead.” Directed by the gobsmackingly gifted Petra Collins […]"
       }
     ],
     "cinephilia": [
